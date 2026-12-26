@@ -1,0 +1,13 @@
+{
+  "disjoint_identifiers": 243816,
+  "files_checked": 1026,
+  "max_order_error": 1.7763568394002505e-15,
+  "records": 63744,
+  "schur_error_mm2": 7.290168468898628e-11,
+  "sets": 51000,
+  "solves": 180000,
+  "stage_headers": 87,
+  "test_after_cal": true,
+  "verification_source": "1ef8c20758226d2a502e1e2ea207a7d56e7b67ff069c9fcefddb3907d66f734b",
+  "verified": true
+}

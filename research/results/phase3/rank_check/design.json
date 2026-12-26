@@ -1,0 +1,17 @@
+{
+  "conclusion": "diagnostic only; do not modify primary estimates or estimators",
+  "frozen": "ab15f817c0e772f10b56f244ae1aef4603c19c3d18ba847457a041bb60989bd2",
+  "main": "575a0f798ac197dbeba97b5c7e5b7ee6176a083c65e5ad9c33682908554c6562",
+  "methods": [
+    "MahalanobisCP",
+    "EdgeCP"
+  ],
+  "post_hoc": true,
+  "repeats": 12,
+  "source": "718ee7e00ca30be590aab46ba39873022fe3e5db7e7c5730f0fcc2ef001eacf5",
+  "targets": [
+    90,
+    95
+  ],
+  "when": "2026-12-26T06:44:34.163+00:00"
+}

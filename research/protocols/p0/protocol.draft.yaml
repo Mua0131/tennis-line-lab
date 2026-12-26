@@ -1,0 +1,149 @@
+# Phase 0 decision record. Design proposals only. Never feed this whole file to an estimator.
+status: PROPOSED_NOT_RUN
+snapshot_date: "2026-12-26"
+study: near_line_tennis
+units: {length: m, time: s, angle: rad, pixel: px, display_distance: mm, display_time: ms}
+independence:
+  unit: one_target_rally_per_independent_session_for_primary
+  split_before_generation: true
+  linked_variants_stay_together: [camera, fps, time, render, noise, crop, detector, augmentation]
+  excluded: [old_A1_trajectories, old_A1_warmups, public_examples]
+  roles: {fit: 1, mine: 2, dev: 3, cal: 4, test: 5, shift: 6, hard_test: 7, gate: 8}
+  streams: {trajectory: 1, camera: 2, timing: 3, detector: 4, missing: 5, warmup: 6, resample: 7, generation: 8}
+  roots: [732601, 732602, 732603]
+  key: [root, phase_id, role_code, panel_id, session_index, parent_index, stream_code]
+  rng: numpy_SeedSequence_PCG64
+  pairing: >
+    Within a paired panel, reuse latent states and standard draws by parent and physical sample ID.
+    Do not assume iid pixel noise across different frame rates. Use a shared draw at common times,
+    independent draws at unrelated times. Keep acquisition phase explicit.
+  warmup: "Per-session ancillary observations only. Same setup, extra independent shots. No target labels."
+  opens: "Disjoint evaluation panels per phase. No target-derived changes. Retire and version a broken panel."
+planned_per_root:
+  p1_sync_parents: 2000
+  p1_sensor_sanity_parents: 256
+  p2_gate_parents: 256
+  p2_core_sessions: 4000
+  p2_ablation_sessions: 512
+  p2_factor_sessions: 512
+  p3_independent_cal_sessions: 2000
+  p3_id_sessions: 4000
+  p3_shift_sessions_per_shift: 1000
+  p3_mc_fixed_cases: 24
+  p3_mc_resamples_per_case_per_source: 500
+  p2_feature_fit: 4000
+  p2_dev: 1000
+  p4_fit_base: 4000
+  p4_mining: 2000
+  p4_fit_extra_attempts_per_augmented_arm: 2000
+  p4_dev: 1000
+  p4_cal: 2000
+  p4_test_id: 4000
+  p4_test_hard: 2000
+  warmup_rallies_per_session_if_enabled: 24
+  cluster_bootstrap: 5000
+controls:
+  legacy_geometry:
+    resolution_px: [1920, 1080]
+    intrinsics_px: [1200, 1200, 960, 540]
+    centers_m: {A: [6,-6,4], B: [6,6,4], C: [1,-8,5], D: [1,8,5]}
+    aim_m: [-1,0,0.7]
+    names: {stereo: [A,B], three: [A,B,C], four: [A,B,C,D]}
+    narrow_B_m: [[6,-5,4], [6,-5.75,4]]
+    note: "Only the A,B pair is inherited. C,D and narrow rigs are proposals. Test frusta before freezing."
+  court:
+    axis: positive_x_out_positive_z_up_right_handed
+    baseline_outer_x_m: 0
+    length_m: 23.77
+    singles_width_m: 8.23
+    doubles_width_m: 10.97
+    baseline_width_m: 0.05
+    scope: single_straight_baseline_excluding_corners
+  p1_match:
+    exposure_model: instantaneous
+    readout: legacy_precontact_only
+    time_A_ms: [-100,0]
+    forecast_ms: [25,33.3333333333333]
+    uniform_contact_x_m: [-0.15,0.15]
+    uniform_y_m: [-3,3]
+    velocity_ranges_mps: [[12,28],[-5,5],[-9,-4]]
+    gravity_mps2: 9.81
+    drag_cd: 0
+    radius_m: 0.0335
+    fps: [60,120,240]
+    frame_offsets: [0,0.25,0.5,1]
+    sign: true_minus_assumed_for_tag_error_or_B_minus_A_for_physical
+    sigma_px: [0,1]
+    contrasts: [physical_shift_index_timing, physical_shift_known_timing, frozen_observations_wrong_time]
+    supplementary: {direction: negative, same_ms: [0,2,4,8], fixed_frames: 8}
+  synthetic_reference:
+    purpose: "Prototype design domain, not measured rig/ball characteristics."
+    cameras: [A,B]
+    fps: 120
+    time_relative_to_observable_trigger_ms: [-100,100]
+    trigger_to_touch_uniform_ms: [-20,20]
+    clock_anchor: A
+    physical_phase_B_frames_uniform: [-0.5,0.5]
+    clock_error_convention: "true exposure midpoint minus public nominal time before warmup"
+    residual_B_frames_uniform: [-0.25,0.25]
+    time_sensor: global_shutter
+    exposure_ms_uniform: [0.125,0.5]
+    clock_jitter_sd_ms: 0.05
+    rotation_sd_per_axis_deg: 0.02
+    camera_center_sd_per_axis_mm: 2
+    focal_fraction_sd: 0.001
+    principal_point_sd_px: 0.25
+    lens_order: [k1,k2,p1,p2,k3]
+    lens_coefficients: [-0.05,0.01,0.0002,-0.0001,0.0]
+    lens_estimate: nominal_except_dedicated_tests
+    per_coordinate_floor_sd_px: 0.5
+    detector_line_variance_multiplier: 0.25
+    signed_bias_as_blur_fraction: 0
+    random_dropout_probability: 0.05
+    stamp_convention: midpoint
+    g_mps2: 9.81
+    radius_m: 0.0335
+    mass_kg: 0.0577
+    air_density_kgpm3: 1.20
+    drag_cd: 0.507
+    spin_radps: 0
+    nominal_wind_mps: [0,0,0]
+    speed_mps_uniform: [15,30]
+    elevation_below_horizontal_deg_uniform: [10,25]
+    azimuth_about_outward_normal_deg_uniform: [-20,20]
+    along_y_m_uniform: [-3,3]
+    normal_restitution: 0.75
+    impact_friction: 0.35
+    inertia_model: thin_spherical_shell
+    contact_ms: 4
+    ellipse_multipliers: [1,1]
+    asymmetric_shift_mm: 0
+    contact_reference: synthetic_swept_only
+    abs_d_bucket_edges_mm: [0,5,20,50,100,150]
+    bucket_probabilities: [0.20,0.20,0.20,0.20,0.20]
+    p_inside: 0.5
+    p_exactly_zero_random_draws: 0
+    exact_boundary_fixtures: true
+    measurement_error_draws: "zero-mean normal unless stated. Calibration shared per session. Dropout Bernoulli."
+    detector_evidence: "Noisy observation-derived proxy or fitted detector feature. Never expose the exact injected covariance."
+    caveat: "Use independently calibrated sensor and contact priors before any real accuracy claims."
+acceptance:
+  ideal_max_xy_mm_strictly_below: 0.1
+  ideal_valid_fraction: 1
+  all_analytic_jacobians_fd: true
+  fd_steps_scaled: [1.0e-4,1.0e-5,1.0e-6,1.0e-7]
+  fd_atol: 1.0e-7
+  fd_rtol: 1.0e-5
+  stop_if_unmet: true
+analysis:
+  primary: "P95(abs(d_hat-d_true)) Ours minus time-matched strong B3, on paired valid events, mm"
+  mandatory_joint_reporting: [method_valid_fractions, failures_difference, individual_valid_metrics, common_valid_metrics]
+  conformal_alpha: [0.10,0.05]
+  risk_common_targets: [0.50,0.75,0.90,0.95]
+  no_extrapolation_beyond_attained_coverage: true
+  p4_design: {uniform_reference_exploration: 0.25, failure_reweighting: 0.75, smooth_pseudocount_per_outcome: 1}
+  tie_breaking: block
+  zero_automatic: NA
+  figures: [pdf_vector,png_300dpi]
+  tables: [csv,markdown,latex_booktabs]
+  conditional_network: "Disabled. Requires independent repeatable unexplained residual evidence and a new protocol."

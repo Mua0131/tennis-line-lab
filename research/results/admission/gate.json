@@ -1,0 +1,33 @@
+{
+  "G0": true,
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "G5": true,
+  "accepted_at": "2026-12-26T06:11:05.005+00:00",
+  "convergence": {
+    "edge_mm": 1.3877787807814457e-14,
+    "exposure_px": 1.4742909115739167e-09,
+    "jet_mm": 6.669109398423111e-09,
+    "jet_v": 5.9827698351000436e-12,
+    "rk_mm": 6.077609668501409e-09
+  },
+  "derivative_blocks": 88,
+  "diagnostic_raw_fails": 27,
+  "invariance": {
+    "clock_origin_mm": 1.110422864769589e-08,
+    "clock_origin_ms": 5.51841992241231e-10,
+    "permutation_mm": 1.4210854715202004e-11,
+    "projective_scale_px": 4.547473508864641e-13
+  },
+  "isolation": {
+    "disjoint_keys": 576,
+    "permuted_prediction_sha": "1adc392d3616d686c4188a2bc3cededcd76597d583156308cad3adabb1006341",
+    "rejected_keys": 10
+  },
+  "linear_solves": 36,
+  "max_mm": 5.949915082114647e-07,
+  "numerical_reads": 46080,
+  "scope": "Matched gates. B1raw curved panel is a failed diagnostic.",
+  "steps": 4
+}

@@ -1,0 +1,11 @@
+{
+  "diagnostic_only": true,
+  "files": {
+    "groups.csv": "c0bb3d9cbdd79b1b75fbb58ee75afaa630e72843af6372442356a3f9d027b149",
+    "replays.csv": "1782b14bba77a4506191fd251ff5621bc830b57c358c32b507ec3936f75c1bcb",
+    "summary.csv": "c11be48333569c466c8f9fad4bd87ca204fa76267989913f9c15264e9c0e0e51"
+  },
+  "method": "Targeted_4000_2000",
+  "script": "f96619631d19a96f6d611d1ff8c610ac92b9c86b0c0a134f05e94aaf4da0086d",
+  "verified_at": "2026-12-26T07:09:12.883+00:00"
+}

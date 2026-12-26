@@ -1,0 +1,397 @@
+{
+  "evidence": {
+    "b3_nominal_extra_reads": 2304,
+    "b3_nominal_max_mm": 1.134575651513495e-08,
+    "data_partition": {
+      "by_role_including_followup": {
+        "2_dev": 3000,
+        "2_fit": 12000,
+        "2_test": 35616,
+        "3_cal": 78000,
+        "3_dev": 6744,
+        "3_shift": 39000,
+        "3_test": 156000,
+        "4_cal": 6000,
+        "4_dev": 6000,
+        "4_fit": 30000,
+        "4_hard_test": 6000,
+        "4_mine": 6000,
+        "4_shift": 12000,
+        "4_test": 12000
+      },
+      "disjoint_ranges": 255,
+      "input_ledgers": 765,
+      "statement": "No overlap of the recorded input ranges, apart from paired P2 conditions. MC checked by P3 audit."
+    },
+    "empty_csv_cells": 0,
+    "file_checks": {
+      ".csv": 106,
+      ".html": 6,
+      ".json": 4609,
+      ".log": 5,
+      ".md": 19,
+      ".npz": 7058,
+      ".pdf": 36,
+      ".png": 29,
+      ".svg": 29,
+      ".tex": 9,
+      ".xml": 5,
+      ".yaml": 1,
+      "array_bytes": 20146440936,
+      "arrays": 142642,
+      "blank_cells": 0,
+      "bytes": 20231171786,
+      "csv_cells": 2333485,
+      "csv_rows": 103677,
+      "elements": 2574063396,
+      "not_applicable": 188292,
+      "numeric_elements": 2574063396
+    },
+    "finite_values": true,
+    "gates": {
+      "derivative_blocks": 88,
+      "derivative_steps": 4,
+      "diagnostic_B1raw_groups_failed": 27,
+      "diagnostic_B1raw_part_of_acceptance": false,
+      "gates": {
+        "G0": true,
+        "G1": true,
+        "G2": true,
+        "G3": true,
+        "G4": true,
+        "G5": true
+      },
+      "ideal_max_mm": 5.949915082114647e-07,
+      "ideal_required_reads": 46080,
+      "learned_max_mm": 0.027621334059871824,
+      "schur_checks": 9
+    },
+    "handoff": {
+      "cases": 64,
+      "engine_launched": false,
+      "frames": 3200,
+      "max_px": 7.626344918775623e-13,
+      "physical_camera": false,
+      "pinhole_max_px": 9.094947017729282e-13
+    },
+    "limitations": [
+      "P2 to P4 use finite arrays and explicit status masks.",
+      "NA is structural for undefined metrics. The open-ended distance band is a label.",
+      "Historical P1 compact visibility masks are outside the P2 to P4 numerical record.",
+      "Controlled simulation only. No camera recordings, UE runtime, or certification tested."
+    ],
+    "missing_required_files": 0,
+    "output_checks": {
+      "booktabs": {
+        "EXPERIMENTS_REPORT/paper_tables": 7,
+        "Phase2/all_conditions": 43,
+        "Phase2/paper_tables": 7,
+        "Phase3/all_conditions": 24,
+        "Phase3/paper_tables": 8,
+        "Phase3_Dev/paper_tables": 1,
+        "Phase3_Sealed/paper_tables": 1,
+        "Phase4/all_conditions": 17,
+        "Phase4/paper_tables": 10
+      },
+      "booktabs_table_count": 118,
+      "clearance_min_px": 26,
+      "editions": {
+        "EXPERIMENTS_REPORT": 12,
+        "Phase2": 13,
+        "Phase3": 12,
+        "Phase3_Dev": 8,
+        "Phase3_Sealed": 8,
+        "Phase4": 12
+      },
+      "pdf": {
+        "book": {
+          "links": 18,
+          "min_text_characters": 535,
+          "pages": 78,
+          "sha256": "b49cd3b4b47bc3d2e9a2730c42666751610152cc628ff1f312e501fc8f93f8b5",
+          "vectors_only": false
+        },
+        "bookmarks": 7,
+        "documents": {
+          "EXPERIMENTS_REPORT": {
+            "links": 5,
+            "min_text_characters": 544,
+            "pages": 12,
+            "sha256": "8a9d944bc60ada6f87a347ae651babeb457aa8a951e1e8eb456b9e8db3fc667e",
+            "vectors_only": false
+          },
+          "EXPERIMENTS_REPORT/01_delay": {
+            "links": 0,
+            "min_text_characters": 222,
+            "pages": 1,
+            "sha256": "dd50d2e20e9537762eabd508a0e608dba915c5d10b04edc941ecf7be53ecd774",
+            "vectors_only": true
+          },
+          "EXPERIMENTS_REPORT/02_methods": {
+            "links": 0,
+            "min_text_characters": 198,
+            "pages": 1,
+            "sha256": "7177af9211fcfb077806f37bf9afc457274a9c42bf95ddb205cc6d1a40c5f2b1",
+            "vectors_only": true
+          },
+          "EXPERIMENTS_REPORT/03_budget": {
+            "links": 0,
+            "min_text_characters": 191,
+            "pages": 1,
+            "sha256": "61d57963ab00d99d21779388d995f464e9adde88a6d5b7a7cef9636c207b7072",
+            "vectors_only": true
+          },
+          "EXPERIMENTS_REPORT/04_review": {
+            "links": 0,
+            "min_text_characters": 219,
+            "pages": 1,
+            "sha256": "bf5b1f96a5bffc6e23561b15f5cc0a65aeb45e5fca33a23d683ec9c915c002ce",
+            "vectors_only": true
+          },
+          "EXPERIMENTS_REPORT/05_targeted": {
+            "links": 0,
+            "min_text_characters": 208,
+            "pages": 1,
+            "sha256": "ae11c3321b267ef3387cccf95207b2807759622e88192bff445f391903b78530",
+            "vectors_only": true
+          },
+          "EXPERIMENTS_REPORT/06_failures": {
+            "links": 0,
+            "min_text_characters": 110,
+            "pages": 1,
+            "sha256": "89ee4e7bf9d7f00d9e0f3fda78252769ef450b252123ce535c1654fa559c40f5",
+            "vectors_only": true
+          },
+          "Phase2": {
+            "links": 3,
+            "min_text_characters": 619,
+            "pages": 13,
+            "sha256": "86ff23d454499169ef8aa15c2ddb1763dfa26f01ba191a542497529eae850395",
+            "vectors_only": false
+          },
+          "Phase2/01_primary": {
+            "links": 0,
+            "min_text_characters": 198,
+            "pages": 1,
+            "sha256": "7177af9211fcfb077806f37bf9afc457274a9c42bf95ddb205cc6d1a40c5f2b1",
+            "vectors_only": true
+          },
+          "Phase2/02_calls": {
+            "links": 0,
+            "min_text_characters": 126,
+            "pages": 1,
+            "sha256": "fed4f4595cdd859a6aeecc9b1abf09450cb874b317baedc0c62e7b464638c43f",
+            "vectors_only": true
+          },
+          "Phase2/03_geometry": {
+            "links": 0,
+            "min_text_characters": 191,
+            "pages": 1,
+            "sha256": "1f19157ff3aa6884ed5c9cafefde2d3861d55f7e3b45e72320ff831cec22ba65",
+            "vectors_only": true
+          },
+          "Phase2/04_occlusion": {
+            "links": 0,
+            "min_text_characters": 184,
+            "pages": 1,
+            "sha256": "28bd4d44225465551be40b5112c78fd41eea73e382fa933809b3e5575d6a14b8",
+            "vectors_only": true
+          },
+          "Phase2/05_budget": {
+            "links": 0,
+            "min_text_characters": 143,
+            "pages": 1,
+            "sha256": "f4cbeafb7b91aa9a289920bbfbf1104a1af48944e10dd800b161da40f2ad3703",
+            "vectors_only": true
+          },
+          "Phase2/06_ablation": {
+            "links": 0,
+            "min_text_characters": 200,
+            "pages": 1,
+            "sha256": "f81b5bfa56065764c9aa7da288d2d179ab071cff6aac935515ee45675d8a0bb8",
+            "vectors_only": true
+          },
+          "Phase3": {
+            "links": 2,
+            "min_text_characters": 558,
+            "pages": 12,
+            "sha256": "e6d3c3069ca66d6a4c27a66dde358e65698b81e2ee95de223dd126fc1816e85f",
+            "vectors_only": false
+          },
+          "Phase3/01_mc": {
+            "links": 0,
+            "min_text_characters": 163,
+            "pages": 1,
+            "sha256": "d1add67c231f3af793b3b717b0d9447680f6050598f937f81285ea53dc1c2b7d",
+            "vectors_only": true
+          },
+          "Phase3/02_id": {
+            "links": 0,
+            "min_text_characters": 172,
+            "pages": 1,
+            "sha256": "e15cae49002fb28ca454712b3a8bf45c569d34b1c8e157470f8e3f2587b25ec4",
+            "vectors_only": true
+          },
+          "Phase3/03_pairs": {
+            "links": 0,
+            "min_text_characters": 184,
+            "pages": 1,
+            "sha256": "0a56270bc72d281ccc81a097c9ec752dbc9248d54ce993300bf1b23b2e8a4b7f",
+            "vectors_only": true
+          },
+          "Phase3/04_shift": {
+            "links": 0,
+            "min_text_characters": 135,
+            "pages": 1,
+            "sha256": "19e28f58148e0dfadca87e9271a9ed5d6b72eafc16028ac244d29bf9b7db074d",
+            "vectors_only": true
+          },
+          "Phase3/05_risk": {
+            "links": 0,
+            "min_text_characters": 219,
+            "pages": 1,
+            "sha256": "bf5b1f96a5bffc6e23561b15f5cc0a65aeb45e5fca33a23d683ec9c915c002ce",
+            "vectors_only": true
+          },
+          "Phase3/06_regions": {
+            "links": 0,
+            "min_text_characters": 152,
+            "pages": 1,
+            "sha256": "1d3033c96faa7fdf37cfe4c06dc9474ac05d6da53cc81f7307d601abed80877e",
+            "vectors_only": true
+          },
+          "Phase3_Dev": {
+            "links": 0,
+            "min_text_characters": 535,
+            "pages": 8,
+            "sha256": "bdb34f776f558e6e3b1204d62577a05e69d6c6f0a717c18aa36a298e3afa3f4d",
+            "vectors_only": false
+          },
+          "Phase3_Dev/timeline_ID": {
+            "links": 0,
+            "min_text_characters": 228,
+            "pages": 1,
+            "sha256": "69b488499e29053095830b9bbf3e0c25c39761789b2279e338c547851236bd2d",
+            "vectors_only": true
+          },
+          "Phase3_Dev/timeline_full": {
+            "links": 0,
+            "min_text_characters": 225,
+            "pages": 1,
+            "sha256": "87b18e3ea096a344bec80d0e9a7458c19c60799da596bb420729227f702a72cf",
+            "vectors_only": true
+          },
+          "Phase3_Sealed": {
+            "links": 0,
+            "min_text_characters": 598,
+            "pages": 8,
+            "sha256": "086d55b22b419de023b9c298f022244a4de85ada688ea70f0cb3ca2aedd89130",
+            "vectors_only": false
+          },
+          "Phase3_Sealed/timeline_ID": {
+            "links": 0,
+            "min_text_characters": 222,
+            "pages": 1,
+            "sha256": "dc16a550e052059194dcae5d4b8dbc0863b762176eb73544a3194b57ab2f7c0d",
+            "vectors_only": true
+          },
+          "Phase3_Sealed/timeline_full": {
+            "links": 0,
+            "min_text_characters": 208,
+            "pages": 1,
+            "sha256": "a85c61dcd49ce25308ed767c30f4b1e7306e5b600cc2ac20f9c7095d4ce36e98",
+            "vectors_only": true
+          },
+          "Phase4": {
+            "links": 0,
+            "min_text_characters": 540,
+            "pages": 12,
+            "sha256": "906145a2ec9ff19a1c702953689c431a62f466e4c3cb36057e6f6c7fac6de235",
+            "vectors_only": false
+          },
+          "Phase4/01_deltas": {
+            "links": 0,
+            "min_text_characters": 208,
+            "pages": 1,
+            "sha256": "ae11c3321b267ef3387cccf95207b2807759622e88192bff445f391903b78530",
+            "vectors_only": true
+          },
+          "Phase4/02_mix": {
+            "links": 0,
+            "min_text_characters": 126,
+            "pages": 1,
+            "sha256": "01b511e15dba1ea541d1f58208ba384dd0f86d18501ea87fdd2213af17413a49",
+            "vectors_only": true
+          },
+          "Phase4/03_scaled": {
+            "links": 0,
+            "min_text_characters": 230,
+            "pages": 1,
+            "sha256": "204a30347588a9344bc0a20edcf19ea07e7ac9362ec5cffb34f9a9780b424834",
+            "vectors_only": true
+          },
+          "Phase4/04_fixed": {
+            "links": 0,
+            "min_text_characters": 230,
+            "pages": 1,
+            "sha256": "3769ca774b675bd2dd01489fcb846f60d9e5271f52d8dd9ec3cc560a2e9ce824",
+            "vectors_only": true
+          },
+          "Phase4/05_auto": {
+            "links": 0,
+            "min_text_characters": 163,
+            "pages": 1,
+            "sha256": "da7578d0f64e98e85e865bae75aeb79bafc9d4dbc35248b3350c16432d44c22b",
+            "vectors_only": true
+          },
+          "Phase4/06_failures": {
+            "links": 0,
+            "min_text_characters": 110,
+            "pages": 1,
+            "sha256": "89ee4e7bf9d7f00d9e0f3fda78252769ef450b252123ce535c1654fa559c40f5",
+            "vectors_only": true
+          },
+          "Phase4/07_gate": {
+            "links": 0,
+            "min_text_characters": 107,
+            "pages": 1,
+            "sha256": "2e782d59c1dbef6ffa03235937f7c3b6b36c87dbc11845f48543daec10010945",
+            "vectors_only": true
+          }
+        },
+        "standalone_vector_files": 29,
+        "unique_result_pages": 65
+      },
+      "png_svg_pdf_triples": 29
+    },
+    "phase1": {
+      "admitted_ideal_reads": 9216,
+      "original_id": "p1_20261226_01",
+      "repeated": false,
+      "source_tables": {
+        "main_all.csv": "bfc079a8be2939d2898f7132bdc93ee20ad344761f27f7d13fd92c5e00b03c1d",
+        "midterm.csv": "97deffe7b5951edc35ea1a999db656b4ef969fd190453b8c098b4bce34251771"
+      }
+    },
+    "project": "p234_v1",
+    "pytest": {
+      "admission": 103,
+      "final": 137,
+      "p3_admission": 124,
+      "p4_admission": 129
+    },
+    "receipt_links": 12921,
+    "scientific_tables": {
+      "P2_rows": 1018368,
+      "P3_MC": 180000,
+      "P3_sets": 51000,
+      "P4_negative_control": 273000,
+      "P4_network": false,
+      "P4_rows": 1248000
+    },
+    "validator_tests": 21
+  },
+  "index_sha256": "63366f8d2ba0eb0f15351e96a4fef49c1e4e84a945209f34086c02c0f8809714",
+  "utc": "2026-12-26T07:45:14.619+00:00",
+  "verified": true
+}

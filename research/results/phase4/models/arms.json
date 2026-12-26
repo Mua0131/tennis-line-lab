@@ -1,0 +1,258 @@
+[
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Base",
+    "name": "Base_500_0",
+    "new": 0
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Random",
+    "name": "Random_500_250",
+    "new": 250
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Stratified",
+    "name": "Stratified_500_250",
+    "new": 250
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Targeted",
+    "name": "Targeted_500_250",
+    "new": 250
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "NoUpdate",
+    "name": "NoUpdate_500_250",
+    "new": 250
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Random",
+    "name": "Random_500_2000",
+    "new": 2000
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Stratified",
+    "name": "Stratified_500_2000",
+    "new": 2000
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Targeted",
+    "name": "Targeted_500_2000",
+    "new": 2000
+  },
+  {
+    "base": 500,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "NoUpdate",
+    "name": "NoUpdate_500_2000",
+    "new": 2000
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Base",
+    "name": "Base_1000_0",
+    "new": 0
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Random",
+    "name": "Random_1000_500",
+    "new": 500
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Stratified",
+    "name": "Stratified_1000_500",
+    "new": 500
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Targeted",
+    "name": "Targeted_1000_500",
+    "new": 500
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "NoUpdate",
+    "name": "NoUpdate_1000_500",
+    "new": 500
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Random",
+    "name": "Random_1000_2000",
+    "new": 2000
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Stratified",
+    "name": "Stratified_1000_2000",
+    "new": 2000
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Targeted",
+    "name": "Targeted_1000_2000",
+    "new": 2000
+  },
+  {
+    "base": 1000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "NoUpdate",
+    "name": "NoUpdate_1000_2000",
+    "new": 2000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Base",
+    "name": "Base_2000_0",
+    "new": 0
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Random",
+    "name": "Random_2000_1000",
+    "new": 1000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Stratified",
+    "name": "Stratified_2000_1000",
+    "new": 1000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Targeted",
+    "name": "Targeted_2000_1000",
+    "new": 1000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "NoUpdate",
+    "name": "NoUpdate_2000_1000",
+    "new": 1000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Random",
+    "name": "Random_2000_2000",
+    "new": 2000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Stratified",
+    "name": "Stratified_2000_2000",
+    "new": 2000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "Targeted",
+    "name": "Targeted_2000_2000",
+    "new": 2000
+  },
+  {
+    "base": 2000,
+    "comparison": "attempts",
+    "curve": "fixed",
+    "method": "NoUpdate",
+    "name": "NoUpdate_2000_2000",
+    "new": 2000
+  },
+  {
+    "base": 4000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Base",
+    "name": "Base_4000_0",
+    "new": 0
+  },
+  {
+    "base": 4000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Random",
+    "name": "Random_4000_2000",
+    "new": 2000
+  },
+  {
+    "base": 4000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Stratified",
+    "name": "Stratified_4000_2000",
+    "new": 2000
+  },
+  {
+    "base": 4000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "Targeted",
+    "name": "Targeted_4000_2000",
+    "new": 2000
+  },
+  {
+    "base": 4000,
+    "comparison": "attempts",
+    "curve": "scaled",
+    "method": "NoUpdate",
+    "name": "NoUpdate_4000_2000",
+    "new": 2000
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "chapters": [
+    {
+      "chapter": "总述",
+      "file": "EXPERIMENTS_REPORT.pdf",
+      "sha256": "8a9d944bc60ada6f87a347ae651babeb457aa8a951e1e8eb456b9e8db3fc667e",
+      "first": 1,
+      "last": 12
+    },
+    {
+      "chapter": "01　双机位时间差与落点偏移",
+      "file": "Phase1.pdf",
+      "sha256": "b8feaf5f0aa6e74a052eeeb960dff45c68f4e5349ba27e3fe035deda46427953",
+      "first": 13,
+      "last": 25
+    },
+    {
+      "chapter": "02　触地重建与误差来源",
+      "file": "Phase2.pdf",
+      "sha256": "86ff23d454499169ef8aa15c2ddb1763dfa26f01ba191a542497529eae850395",
+      "first": 26,
+      "last": 38
+    },
+    {
+      "chapter": "03　不确定性与人工复核",
+      "file": "Phase3.pdf",
+      "sha256": "e6d3c3069ca66d6a4c27a66dde358e65698b81e2ee95de223dd126fc1816e85f",
+      "first": 39,
+      "last": 50
+    },
+    {
+      "chapter": "04　定向困难样本生成",
+      "file": "Phase4.pdf",
+      "sha256": "906145a2ec9ff19a1c702953689c431a62f466e4c3cb36057e6f6c7fac6de235",
+      "first": 51,
+      "last": 62
+    },
+    {
+      "chapter": "附录 A　开发集失败案例",
+      "file": "Phase3_Dev.pdf",
+      "sha256": "bdb34f776f558e6e3b1204d62577a05e69d6c6f0a717c18aa36a298e3afa3f4d",
+      "first": 63,
+      "last": 70
+    },
+    {
+      "chapter": "附录 B　封存集失败案例",
+      "file": "Phase3_Sealed.pdf",
+      "sha256": "086d55b22b419de023b9c298f022244a4de85ada688ea70f0cb3ca2aedd89130",
+      "first": 71,
+      "last": 78
+    }
+  ],
+  "pages": 78,
+  "sha256": "b49cd3b4b47bc3d2e9a2730c42666751610152cc628ff1f312e501fc8f93f8b5",
+  "includes_phase1": true
+}

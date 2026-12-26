@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-26T06:39:39.811+00:00",
+  "model": "ab15f817c0e772f10b56f244ae1aef4603c19c3d18ba847457a041bb60989bd2",
+  "sources": {
+    "records/dev/ID/732601/scores/Ours.npz": "bd24aac687576c8420f459333989b740296658671891ca323ab170d42cafda27",
+    "records/dev/ID/732602/scores/Ours.npz": "6baa2d80f1939d3e56d961b32b9ede7ec3bdc294c30fa08bb6ffc311c5f3f220",
+    "records/dev/ID/732603/scores/Ours.npz": "8c8b0f768087a0b2d96aef919a50088f5c0482651a4649877d5a0d07f73e00bf",
+    "records/dev/S1_four/732601/scores/Ours.npz": "49992d1205c31464120cba74ebfc74669829796a0ae06c7f00af8d7a3462e70f",
+    "records/dev/S1_four/732602/scores/Ours.npz": "788e9d1efcbe58c7ab29871bcea2323b3d72e33280e3edf146a9e5fb823e3148",
+    "records/dev/S1_four/732603/scores/Ours.npz": "e426d0069c6da287176c09b5582f7c72d28e0efc5cc1c3d29df0c5a48ec8e5e4",
+    "records/dev/S1_narrow/732601/scores/Ours.npz": "12335a7108e32a33746ac91dc78c407f26977f935f0a95ffef1ae03fabacc7f9",
+    "records/dev/S1_narrow/732602/scores/Ours.npz": "d0047dcba093d2df289d246a483a931667fb961578b0d378dcc479f2d2194d4d",
+    "records/dev/S1_narrow/732603/scores/Ours.npz": "3db2b61cfc7532a92c6ad08b8fef8ba41ef1dab7ec85b5546b124e3100df2db3",
+    "records/dev/S1_three/732601/scores/Ours.npz": "e373fff29318dd5bef96cd245c71a22ea2a23854b7599cb60e422fd818fb4a75",
+    "records/dev/S1_three/732602/scores/Ours.npz": "b87967b791366311e65401c5392c278ef601257bf2f058925f6ee835fb2fc034",
+    "records/dev/S1_three/732603/scores/Ours.npz": "b8ad3aedb234a642176f88b0fbaae1f600cd6428b924c5df5ba7753fe2a02930",
+    "records/dev/S2_jitter/732601/scores/Ours.npz": "c0b865d1705d5f41fecbc5fd8a0305072b782987619ac8b021bf96ebeaec6c8e",
+    "records/dev/S2_jitter/732602/scores/Ours.npz": "7f9cf7319fb4de3715240cecffc93118c6c03df642f09d0874c5662112ae110c",
+    "records/dev/S2_jitter/732603/scores/Ours.npz": "6b2db40a6930ab5c962d383e7c0d3e155cfd24805abf3777484622f79fb05f8b",
+    "records/dev/S2_joint/732601/scores/Ours.npz": "000dedfab93ad1a20d85165833b6aa7f7aebffbdf738fe58232e9c929ebfc9eb",
+    "records/dev/S2_joint/732602/scores/Ours.npz": "85554a4b37eb77a3dc4cae3190fab8ece29f20458aae3d3f2e10d9baf6d95a5f",
+    "records/dev/S2_joint/732603/scores/Ours.npz": "4cebdd3d2b65b7421ff8c24ee9f83beb52c96c12586aefc4b3b081227b7cf984",
+    "records/dev/S2_jump/732601/scores/Ours.npz": "7ace4afcabc25bf284189d6ad2caae0b711ba326b86697cb8ab588d199836737",
+    "records/dev/S2_jump/732602/scores/Ours.npz": "348a23e28c04978c431158a88de49366f6d07a20eead36ddc7f0759aeeebcb47",
+    "records/dev/S2_jump/732603/scores/Ours.npz": "a3ce1e0060bb7a5da1db70cd8e3a13a8664ae87b4b9f60073cd5d918eeed94ee",
+    "records/dev/S2_long/732601/scores/Ours.npz": "8ce2ef3b8b077ab82564516e8bc32bbff236c7f1350a7b99f577014d64f85590",
+    "records/dev/S2_long/732602/scores/Ours.npz": "15f5874de2ea2351b184b559744117f7332be5f572dd291d794f1225e8e46d88",
+    "records/dev/S2_long/732603/scores/Ours.npz": "0819fa2b3f417dda2f66d1c8f5e040fe2e918d09207f20eadaba48613490ca2d",
+    "records/dev/S2_offset/732601/scores/Ours.npz": "3890b2fa455450e8a5e8a6299ef333f318c1b3bea1b0c6d420e4ff4ee83b4090",
+    "records/dev/S2_offset/732602/scores/Ours.npz": "dbd8bb8643f79bd5a591dd24621460bbbaf707276d28ede4a282f7281e69a795",
+    "records/dev/S2_offset/732603/scores/Ours.npz": "fea873a5863c9833d25200c455714a4169e2b70afdd32b5b358312b7dc30b966",
+    "records/dev/S3_fast/732601/scores/Ours.npz": "7a13cd0e241983894bd95877a1ee0ee94f913deec9656a544e5def53eda023d7",
+    "records/dev/S3_fast/732602/scores/Ours.npz": "a79caa92f2bffdb17db6f614db3c153eada160624bf3f46cc71b3cbf3858b88e",
+    "records/dev/S3_fast/732603/scores/Ours.npz": "5afafd939470e64be931fd2e7fca427fc18bbb57495631e3d5a1d39cd38e42fa",
+    "records/dev/S3_joint/732601/scores/Ours.npz": "37e3fcafa699e6f9d600e1f84fd972de74feccc8b4909e09eb1cceb741606e83",
+    "records/dev/S3_joint/732602/scores/Ours.npz": "138d95cf600d0b85cb5320bb490db369ead8ced7e60792b5de1c475fd4e9bf0c",
+    "records/dev/S3_joint/732603/scores/Ours.npz": "00f0e4e636f8137cb61e94935f29940855b4e502d382dd48839563da0a3bfcdc",
+    "records/dev/S3_shallow/732601/scores/Ours.npz": "2c96aa62b0044ee6e65548162b153b5302afd3aec96acd7f19b5aa9096a9dd08",
+    "records/dev/S3_shallow/732602/scores/Ours.npz": "bc521b361d22d20f58063fd172fa99c53e8723f43cfeee67011a4bf5dc4d50d4",
+    "records/dev/S3_shallow/732603/scores/Ours.npz": "4e63c3e40c2e7c4bc5eb8c0e39fd2a9251eefdbcbd3fb9bf81026a8da6708dd9",
+    "records/dev/S4_material/732601/scores/Ours.npz": "badff1ecc044b3f53b80e6335f32d229bb970050212941023a696ee452fba36a",
+    "records/dev/S4_material/732602/scores/Ours.npz": "5bf72a70592c65c07260d559c0d6d17a605fdd1bcadf915eb55b4854a3d4c5f0",
+    "records/dev/S4_material/732603/scores/Ours.npz": "25a3b3590261776b38596c441a457c8650565e358561f4b5e1396d692b483ca4",
+    "records/dev/S4_multiple/732601/scores/Ours.npz": "507dba1ce504a7d70932dbb5b96f7f912b5800293f41df68c90f94898921943b",
+    "records/dev/S4_multiple/732602/scores/Ours.npz": "a7a078087d13674eb47fcd084b09b6f3047209ecb55ec88e2f66420b52d5303a",
+    "records/dev/S4_multiple/732603/scores/Ours.npz": "5e2db19d39cf3a1e2c08e6787fd1bcf873e9529691bdf875f6402aecfd156f59"
+  },
+  "thresholds": {
+    "732601": {
+      "dev": {
+        "d_scale": 6.172033084523544,
+        "fixed_band": 11.045152946921128,
+        "n": 1000,
+        "xy_scale": 5.389404934110863
+      }
+    },
+    "732602": {
+      "dev": {
+        "d_scale": 5.966638871377824,
+        "fixed_band": 10.608161303788727,
+        "n": 1000,
+        "xy_scale": 5.283953941478461
+      }
+    },
+    "732603": {
+      "dev": {
+        "d_scale": 5.829927519377062,
+        "fixed_band": 9.981765168619425,
+        "n": 1000,
+        "xy_scale": 5.320605581640178
+      }
+    }
+  }
+}

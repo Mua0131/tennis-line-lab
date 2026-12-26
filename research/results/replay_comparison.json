@@ -1,0 +1,61 @@
+{
+  "equal_csv_after_dropping_bookkeeping": {
+    "phase2/sessions.csv": 567,
+    "phase4/labelled/costs.csv": 48,
+    "phase4/mining/costs.csv": 3,
+    "phase4/models/fit_costs.csv": 96,
+    "phase4/tables/resolved_cost.csv": 216
+  },
+  "excluded_runtime_csv": [
+    "development/throughput.csv",
+    "phase2/benchmark/B1.csv",
+    "phase2/benchmark/B1raw.csv",
+    "phase2/benchmark/B2.csv",
+    "phase2/benchmark/B2clock.csv",
+    "phase2/benchmark/B3fixed.csv",
+    "phase2/benchmark/B3matched.csv",
+    "phase2/benchmark/B3nominal.csv",
+    "phase2/benchmark/Ours.csv",
+    "phase2/latency.csv",
+    "phase2/performance.csv"
+  ],
+  "first": "p234_v1",
+  "identical_csv": 90,
+  "identical_model_json": 3,
+  "identical_npz": 7058,
+  "ignored_columns": {
+    "phase2/sessions.csv": [
+      "sha"
+    ],
+    "phase4/labelled/costs.csv": [
+      "full_batch_seconds"
+    ],
+    "phase4/mining/costs.csv": [
+      "synthesis_s",
+      "solver_s",
+      "elapsed_s"
+    ],
+    "phase4/models/fit_costs.csv": [
+      "training_s"
+    ],
+    "phase4/tables/resolved_cost.csv": [
+      "training_s"
+    ]
+  },
+  "index_of_matches_sha256": "00332f445f36251199b9e0c884f61e5a83562f66fc7c8ce13fb9fdc546f0ac68",
+  "method": "Compare two independently re-read SHA-256 indexes and all non-timing fields in mixed tables.",
+  "p1_rerun": true,
+  "passed": true,
+  "phase1_summary_sha256": {
+    "main_all.csv": "bfc079a8be2939d2898f7132bdc93ee20ad344761f27f7d13fd92c5e00b03c1d",
+    "midterm.csv": "97deffe7b5951edc35ea1a999db656b4ef969fd190453b8c098b4bce34251771"
+  },
+  "run_sha256": [
+    "e4a7ac4c4a833a4942075a83b5d60216a29e2d3a8b9e49efc3e9b869dc9ee450",
+    "b1bf1a194b9246747cb656ceab9c95304e909f5a48718d6d5c2c29815a4f4aef"
+  ],
+  "same_hyperparameters_and_fits": true,
+  "second": "replay_01",
+  "seed_policy": "same seeds and parents, no new inferential sample",
+  "verified_sources": 159
+}

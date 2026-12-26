@@ -1,0 +1,53 @@
+{
+  "compiled": 9,
+  "files": {
+    "overview/tables/paper_tables.tex": {
+      "pages": 2,
+      "source_sha256": "0cc6d79ef0076dd14469c892dd524a63971782e4657f5a539a8aaf3a4732a659",
+      "tables": 7
+    },
+    "phase2/report/tables/all_conditions.tex": {
+      "pages": 43,
+      "source_sha256": "c3e31d3b7b6d338ff8a0a2369ae17c37e49756a3c95cec903f8c725049eb24cf",
+      "tables": 43
+    },
+    "phase2/report/tables/paper_tables.tex": {
+      "pages": 2,
+      "source_sha256": "b503a921ee6d949f0d0b869707c488728dcbee9983e0b0ddc054093d94f973bd",
+      "tables": 7
+    },
+    "phase3/cases/dev/report/tables/paper_tables.tex": {
+      "pages": 1,
+      "source_sha256": "252af8d7f1d9489ee903aa99b0d9893457bcbced7076482fa288b0b976cb3d7e",
+      "tables": 1
+    },
+    "phase3/cases/sealed/report/tables/paper_tables.tex": {
+      "pages": 1,
+      "source_sha256": "b95312293660e3b14f626bef260215a88f02060c633bd72f42343ce3e69f9347",
+      "tables": 1
+    },
+    "phase3/report/tables/all_conditions.tex": {
+      "pages": 24,
+      "source_sha256": "cc6940a471f3f8a0cca55bd2f980d06b9e37efc196bdae2cadd5b6d27278ec11",
+      "tables": 24
+    },
+    "phase3/report/tables/paper_tables.tex": {
+      "pages": 2,
+      "source_sha256": "717e154281fbe2b6f29209a622d682954a3b11f7a3ad208cf6cf71aee900b97d",
+      "tables": 8
+    },
+    "phase4/report/tables/all_conditions.tex": {
+      "pages": 17,
+      "source_sha256": "56aa067bd8d990aecd57410c195cb2ceb41f0232df9a3b0c8c582698fbf823ef",
+      "tables": 17
+    },
+    "phase4/report/tables/paper_tables.tex": {
+      "pages": 3,
+      "source_sha256": "34d953d18088a3f695d0b2601303a9d8e8aaa841cdb6c63dd8b8e6adcec0f360",
+      "tables": 10
+    }
+  },
+  "overfull_boxes": 0,
+  "total_tables": 118,
+  "width_pt": 455
+}

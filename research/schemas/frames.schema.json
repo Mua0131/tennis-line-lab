@@ -1,0 +1,89 @@
+{
+  "$id": "urn:tennis:p1:v1:frames",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "camera_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "epoch": {
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "exposure_s": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "frame_id": {
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "image_uri": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nominal_mid_s": {
+      "type": "number"
+    },
+    "pts": {
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "row_delay_s": {
+      "type": "number"
+    },
+    "row_reference_px": {
+      "type": "number"
+    },
+    "session_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "stamp": {
+      "enum": [
+        "start",
+        "midpoint",
+        "end"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "dropped"
+      ]
+    },
+    "timebase_den": {
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "timebase_num": {
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "session_id",
+    "camera_id",
+    "frame_id",
+    "pts",
+    "epoch",
+    "timebase_num",
+    "timebase_den",
+    "stamp",
+    "nominal_mid_s",
+    "exposure_s",
+    "row_delay_s",
+    "row_reference_px",
+    "status",
+    "image_uri"
+  ],
+  "type": "object"
+}

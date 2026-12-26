@@ -1,0 +1,3583 @@
+[
+  {
+    "config": {
+      "known": false
+    },
+    "group": "C",
+    "key": "C_window_warm",
+    "level": "warm",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3nominal",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 4000,
+    "panel": 211,
+    "role": "test",
+    "series": "window",
+    "task": "window"
+  },
+  {
+    "config": {
+      "known": false
+    },
+    "group": "C",
+    "key": "C_past_warm",
+    "level": "warm",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3nominal",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 4000,
+    "panel": 211,
+    "role": "test",
+    "series": "past",
+    "task": "past"
+  },
+  {
+    "config": {
+      "known": true
+    },
+    "group": "C",
+    "key": "C_window_exact",
+    "level": "exact",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 4000,
+    "panel": 211,
+    "role": "test",
+    "series": "window",
+    "task": "window"
+  },
+  {
+    "config": {
+      "known": true
+    },
+    "group": "C",
+    "key": "C_past_exact",
+    "level": "exact",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 4000,
+    "panel": 211,
+    "role": "test",
+    "series": "past",
+    "task": "past"
+  },
+  {
+    "config": {
+      "base": 12,
+      "views": 2
+    },
+    "group": "V",
+    "key": "V_base12_2",
+    "level": "2",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base12",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 12,
+      "views": 3
+    },
+    "group": "V",
+    "key": "V_base12_3",
+    "level": "3",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base12",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 12,
+      "views": 4
+    },
+    "group": "V",
+    "key": "V_base12_4",
+    "level": "4",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base12",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 1,
+      "views": 2
+    },
+    "group": "V",
+    "key": "V_base1_2",
+    "level": "2",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 1,
+      "views": 3
+    },
+    "group": "V",
+    "key": "V_base1_3",
+    "level": "3",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 1,
+      "views": 4
+    },
+    "group": "V",
+    "key": "V_base1_4",
+    "level": "4",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 0.25,
+      "views": 2
+    },
+    "group": "V",
+    "key": "V_base0.25_2",
+    "level": "2",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base0.25",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 0.25,
+      "views": 3
+    },
+    "group": "V",
+    "key": "V_base0.25_3",
+    "level": "3",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base0.25",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 0.25,
+      "views": 4
+    },
+    "group": "V",
+    "key": "V_base0.25_4",
+    "level": "4",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 212,
+    "role": "test",
+    "series": "base0.25",
+    "task": "window"
+  },
+  {
+    "config": {},
+    "group": "A",
+    "key": "A_factors_all",
+    "level": "all",
+    "methods": [
+      "A000",
+      "A001",
+      "A010",
+      "A011",
+      "A100",
+      "A101",
+      "A110",
+      "A111"
+    ],
+    "n_per_seed": 512,
+    "panel": 213,
+    "role": "test",
+    "series": "factors",
+    "task": "window"
+  },
+  {
+    "config": {},
+    "group": "B",
+    "key": "B_remove_all",
+    "level": "all",
+    "methods": [
+      "Ours",
+      "NoDrag",
+      "NoBounce",
+      "NoExposure",
+      "NoBias",
+      "NoRobust",
+      "NoPose",
+      "NoFeature",
+      "IdealFeature",
+      "NoProfile"
+    ],
+    "n_per_seed": 512,
+    "panel": 214,
+    "role": "test",
+    "series": "remove",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_center_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        1.0,
+        1.0,
+        1.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_center_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_center_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        5.0,
+        5.0,
+        5.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_center_5",
+    "level": "5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        10.0,
+        10.0,
+        10.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_center_10",
+    "level": "10",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_rotation_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "rotation",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.01,
+        0.01,
+        0.01,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_rotation_0.01",
+    "level": "0.01",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "rotation",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_rotation_0.02",
+    "level": "0.02",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "rotation",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.05,
+        0.05,
+        0.05,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_rotation_0.05",
+    "level": "0.05",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "rotation",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.1,
+        0.1,
+        0.1,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_rotation_0.1",
+    "level": "0.1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "rotation",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_focal_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "focal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_focal_0.001",
+    "level": "0.001",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "focal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.005,
+        0.005,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_focal_0.005",
+    "level": "0.005",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "focal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.01,
+        0.01,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_focal_0.01",
+    "level": "0.01",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "focal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.0,
+        0.0
+      ]
+    },
+    "group": "F1",
+    "key": "F1_principal_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "principal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        0.25,
+        0.25
+      ]
+    },
+    "group": "F1",
+    "key": "F1_principal_0.25",
+    "level": "0.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "principal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        1.0,
+        1.0
+      ]
+    },
+    "group": "F1",
+    "key": "F1_principal_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "principal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "sig": [
+        0.02,
+        0.02,
+        0.02,
+        2.0,
+        2.0,
+        2.0,
+        0.001,
+        0.001,
+        2.0,
+        2.0
+      ]
+    },
+    "group": "F1",
+    "key": "F1_principal_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 221,
+    "role": "test",
+    "series": "principal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "k1": 0
+    },
+    "group": "F2",
+    "key": "F2_k1_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "k1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "k1": -0.005
+    },
+    "group": "F2",
+    "key": "F2_k1_-0.005",
+    "level": "-0.005",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "k1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "k1": 0.005
+    },
+    "group": "F2",
+    "key": "F2_k1_0.005",
+    "level": "0.005",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "k1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "k1": -0.02
+    },
+    "group": "F2",
+    "key": "F2_k1_-0.02",
+    "level": "-0.02",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "k1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "k1": 0.02
+    },
+    "group": "F2",
+    "key": "F2_k1_0.02",
+    "level": "0.02",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "k1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": 0
+    },
+    "group": "F2",
+    "key": "F2_line_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": -1
+    },
+    "group": "F2",
+    "key": "F2_line_-1",
+    "level": "-1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": 1
+    },
+    "group": "F2",
+    "key": "F2_line_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": -3
+    },
+    "group": "F2",
+    "key": "F2_line_-3",
+    "level": "-3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": 3
+    },
+    "group": "F2",
+    "key": "F2_line_3",
+    "level": "3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": -5
+    },
+    "group": "F2",
+    "key": "F2_line_-5",
+    "level": "-5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "line": 5
+    },
+    "group": "F2",
+    "key": "F2_line_5",
+    "level": "5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "line",
+    "task": "window"
+  },
+  {
+    "config": {
+      "tilt": 0
+    },
+    "group": "F2",
+    "key": "F2_tilt_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "tilt",
+    "task": "window"
+  },
+  {
+    "config": {
+      "tilt": -0.02
+    },
+    "group": "F2",
+    "key": "F2_tilt_-0.02",
+    "level": "-0.02",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "tilt",
+    "task": "window"
+  },
+  {
+    "config": {
+      "tilt": 0.02
+    },
+    "group": "F2",
+    "key": "F2_tilt_0.02",
+    "level": "0.02",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "tilt",
+    "task": "window"
+  },
+  {
+    "config": {
+      "tilt": -0.05
+    },
+    "group": "F2",
+    "key": "F2_tilt_-0.05",
+    "level": "-0.05",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "tilt",
+    "task": "window"
+  },
+  {
+    "config": {
+      "tilt": 0.05
+    },
+    "group": "F2",
+    "key": "F2_tilt_0.05",
+    "level": "0.05",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 222,
+    "role": "test",
+    "series": "tilt",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": 0
+    },
+    "group": "F3",
+    "key": "F3_residual_0",
+    "level": "0",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": -0.25
+    },
+    "group": "F3",
+    "key": "F3_residual_-0.25",
+    "level": "-0.25",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": 0.25
+    },
+    "group": "F3",
+    "key": "F3_residual_0.25",
+    "level": "0.25",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": -0.5
+    },
+    "group": "F3",
+    "key": "F3_residual_-0.5",
+    "level": "-0.5",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": 0.5
+    },
+    "group": "F3",
+    "key": "F3_residual_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": -1
+    },
+    "group": "F3",
+    "key": "F3_residual_-1",
+    "level": "-1",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "residual": 1
+    },
+    "group": "F3",
+    "key": "F3_residual_1",
+    "level": "1",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "residual",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jitter": 0
+    },
+    "group": "F3",
+    "key": "F3_jitter_0",
+    "level": "0",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jitter",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jitter": 0.05
+    },
+    "group": "F3",
+    "key": "F3_jitter_0.05",
+    "level": "0.05",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jitter",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jitter": 0.2
+    },
+    "group": "F3",
+    "key": "F3_jitter_0.2",
+    "level": "0.2",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jitter",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jitter": 1
+    },
+    "group": "F3",
+    "key": "F3_jitter_1",
+    "level": "1",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jitter",
+    "task": "window"
+  },
+  {
+    "config": {
+      "drift": 0
+    },
+    "group": "F3",
+    "key": "F3_drift_0",
+    "level": "0",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "drift",
+    "task": "window"
+  },
+  {
+    "config": {
+      "drift": -10
+    },
+    "group": "F3",
+    "key": "F3_drift_-10",
+    "level": "-10",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "drift",
+    "task": "window"
+  },
+  {
+    "config": {
+      "drift": 10
+    },
+    "group": "F3",
+    "key": "F3_drift_10",
+    "level": "10",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "drift",
+    "task": "window"
+  },
+  {
+    "config": {
+      "drift": -50
+    },
+    "group": "F3",
+    "key": "F3_drift_-50",
+    "level": "-50",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "drift",
+    "task": "window"
+  },
+  {
+    "config": {
+      "drift": 50
+    },
+    "group": "F3",
+    "key": "F3_drift_50",
+    "level": "50",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "drift",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jump": 0
+    },
+    "group": "F3",
+    "key": "F3_jump_0",
+    "level": "0",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jump",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jump": -1
+    },
+    "group": "F3",
+    "key": "F3_jump_-1",
+    "level": "-1",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jump",
+    "task": "window"
+  },
+  {
+    "config": {
+      "jump": 1
+    },
+    "group": "F3",
+    "key": "F3_jump_1",
+    "level": "1",
+    "methods": [
+      "Ours",
+      "NoClock"
+    ],
+    "n_per_seed": 512,
+    "panel": 223,
+    "role": "test",
+    "series": "jump",
+    "task": "window"
+  },
+  {
+    "config": {
+      "blur": 0
+    },
+    "group": "F4",
+    "key": "F4_blur_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "blur",
+    "task": "window"
+  },
+  {
+    "config": {
+      "blur": 0.25
+    },
+    "group": "F4",
+    "key": "F4_blur_0.25",
+    "level": "0.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "blur",
+    "task": "window"
+  },
+  {
+    "config": {
+      "blur": 1
+    },
+    "group": "F4",
+    "key": "F4_blur_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "blur",
+    "task": "window"
+  },
+  {
+    "config": {
+      "floor": 0
+    },
+    "group": "F4",
+    "key": "F4_floor_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "floor",
+    "task": "window"
+  },
+  {
+    "config": {
+      "floor": 0.25
+    },
+    "group": "F4",
+    "key": "F4_floor_0.25",
+    "level": "0.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "floor",
+    "task": "window"
+  },
+  {
+    "config": {
+      "floor": 0.5
+    },
+    "group": "F4",
+    "key": "F4_floor_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "floor",
+    "task": "window"
+  },
+  {
+    "config": {
+      "floor": 1
+    },
+    "group": "F4",
+    "key": "F4_floor_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "floor",
+    "task": "window"
+  },
+  {
+    "config": {
+      "floor": 2
+    },
+    "group": "F4",
+    "key": "F4_floor_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "floor",
+    "task": "window"
+  },
+  {
+    "config": {
+      "bias": 0
+    },
+    "group": "F5",
+    "key": "F5_bias_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "bias",
+    "task": "window"
+  },
+  {
+    "config": {
+      "bias": -0.1
+    },
+    "group": "F5",
+    "key": "F5_bias_-0.1",
+    "level": "-0.1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "bias",
+    "task": "window"
+  },
+  {
+    "config": {
+      "bias": 0.1
+    },
+    "group": "F5",
+    "key": "F5_bias_0.1",
+    "level": "0.1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "bias",
+    "task": "window"
+  },
+  {
+    "config": {
+      "bias": -0.25
+    },
+    "group": "F5",
+    "key": "F5_bias_-0.25",
+    "level": "-0.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "bias",
+    "task": "window"
+  },
+  {
+    "config": {
+      "bias": 0.25
+    },
+    "group": "F5",
+    "key": "F5_bias_0.25",
+    "level": "0.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "bias",
+    "task": "window"
+  },
+  {
+    "config": {
+      "horizontal": 0
+    },
+    "group": "F5",
+    "key": "F5_horizontal_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "horizontal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "horizontal": -0.5
+    },
+    "group": "F5",
+    "key": "F5_horizontal_-0.5",
+    "level": "-0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "horizontal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "horizontal": 0.5
+    },
+    "group": "F5",
+    "key": "F5_horizontal_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "horizontal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "horizontal": -1
+    },
+    "group": "F5",
+    "key": "F5_horizontal_-1",
+    "level": "-1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "horizontal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "horizontal": 1
+    },
+    "group": "F5",
+    "key": "F5_horizontal_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "horizontal",
+    "task": "window"
+  },
+  {
+    "config": {
+      "vertical": 0
+    },
+    "group": "F5",
+    "key": "F5_vertical_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "vertical",
+    "task": "window"
+  },
+  {
+    "config": {
+      "vertical": -0.5
+    },
+    "group": "F5",
+    "key": "F5_vertical_-0.5",
+    "level": "-0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "vertical",
+    "task": "window"
+  },
+  {
+    "config": {
+      "vertical": 0.5
+    },
+    "group": "F5",
+    "key": "F5_vertical_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "vertical",
+    "task": "window"
+  },
+  {
+    "config": {
+      "vertical": -1
+    },
+    "group": "F5",
+    "key": "F5_vertical_-1",
+    "level": "-1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "vertical",
+    "task": "window"
+  },
+  {
+    "config": {
+      "vertical": 1
+    },
+    "group": "F5",
+    "key": "F5_vertical_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 225,
+    "role": "test",
+    "series": "vertical",
+    "task": "window"
+  },
+  {
+    "config": {
+      "cd": 0.507
+    },
+    "group": "F6",
+    "key": "F6_cd_0.507",
+    "level": "0.507",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "cd",
+    "task": "window"
+  },
+  {
+    "config": {
+      "cd": 0.4
+    },
+    "group": "F6",
+    "key": "F6_cd_0.4",
+    "level": "0.4",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "cd",
+    "task": "window"
+  },
+  {
+    "config": {
+      "cd": 0.6
+    },
+    "group": "F6",
+    "key": "F6_cd_0.6",
+    "level": "0.6",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "cd",
+    "task": "window"
+  },
+  {
+    "config": {
+      "spin": 0
+    },
+    "group": "F6",
+    "key": "F6_spin_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "spin",
+    "task": "window"
+  },
+  {
+    "config": {
+      "spin": -1000
+    },
+    "group": "F6",
+    "key": "F6_spin_-1000",
+    "level": "-1000",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "spin",
+    "task": "window"
+  },
+  {
+    "config": {
+      "spin": 1000
+    },
+    "group": "F6",
+    "key": "F6_spin_1000",
+    "level": "1000",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "spin",
+    "task": "window"
+  },
+  {
+    "config": {
+      "spin": -2500
+    },
+    "group": "F6",
+    "key": "F6_spin_-2500",
+    "level": "-2500",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "spin",
+    "task": "window"
+  },
+  {
+    "config": {
+      "spin": 2500
+    },
+    "group": "F6",
+    "key": "F6_spin_2500",
+    "level": "2500",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "spin",
+    "task": "window"
+  },
+  {
+    "config": {
+      "wind": 0
+    },
+    "group": "F6",
+    "key": "F6_wind_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "wind",
+    "task": "window"
+  },
+  {
+    "config": {
+      "wind": -2
+    },
+    "group": "F6",
+    "key": "F6_wind_-2",
+    "level": "-2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "wind",
+    "task": "window"
+  },
+  {
+    "config": {
+      "wind": 2
+    },
+    "group": "F6",
+    "key": "F6_wind_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 226,
+    "role": "test",
+    "series": "wind",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0,
+      "isolate": "integral"
+    },
+    "group": "F4",
+    "key": "F4_integral_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "integral",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.125,
+      "isolate": "integral"
+    },
+    "group": "F4",
+    "key": "F4_integral_0.125",
+    "level": "0.125",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "integral",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.5,
+      "isolate": "integral"
+    },
+    "group": "F4",
+    "key": "F4_integral_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "integral",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 1,
+      "isolate": "integral"
+    },
+    "group": "F4",
+    "key": "F4_integral_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "integral",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 2,
+      "isolate": "integral"
+    },
+    "group": "F4",
+    "key": "F4_integral_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "integral",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0,
+      "isolate": "noise"
+    },
+    "group": "F4",
+    "key": "F4_noise_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "noise",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.125,
+      "isolate": "noise"
+    },
+    "group": "F4",
+    "key": "F4_noise_0.125",
+    "level": "0.125",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "noise",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.5,
+      "isolate": "noise"
+    },
+    "group": "F4",
+    "key": "F4_noise_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "noise",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 1,
+      "isolate": "noise"
+    },
+    "group": "F4",
+    "key": "F4_noise_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "noise",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 2,
+      "isolate": "noise"
+    },
+    "group": "F4",
+    "key": "F4_noise_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "noise",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0,
+      "isolate": "joint"
+    },
+    "group": "F4",
+    "key": "F4_joint_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "joint",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.125,
+      "isolate": "joint"
+    },
+    "group": "F4",
+    "key": "F4_joint_0.125",
+    "level": "0.125",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "joint",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.5,
+      "isolate": "joint"
+    },
+    "group": "F4",
+    "key": "F4_joint_0.5",
+    "level": "0.5",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "joint",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 1,
+      "isolate": "joint"
+    },
+    "group": "F4",
+    "key": "F4_joint_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "joint",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 2,
+      "isolate": "joint"
+    },
+    "group": "F4",
+    "key": "F4_joint_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 224,
+    "role": "test",
+    "series": "joint",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 4,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_contact_center_4",
+    "level": "4",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 2,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_contact_center_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 6,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_contact_center_6",
+    "level": "6",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 4,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_contact_edge_4",
+    "level": "4",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 2,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_contact_edge_2",
+    "level": "2",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "contact": 6,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_contact_edge_6",
+    "level": "6",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "contact_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.75,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_e_center_0.75",
+    "level": "0.75",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.55,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_e_center_0.55",
+    "level": "0.55",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.9,
+      "fix_edge": false
+    },
+    "group": "F7",
+    "key": "F7_e_center_0.9",
+    "level": "0.9",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.75,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_e_edge_0.75",
+    "level": "0.75",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.55,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_e_edge_0.55",
+    "level": "0.55",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "e": 0.9,
+      "fix_edge": true
+    },
+    "group": "F7",
+    "key": "F7_e_edge_0.9",
+    "level": "0.9",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "e_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "mu": 0.35
+    },
+    "group": "F7",
+    "key": "F7_mu_center_0.35",
+    "level": "0.35",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "mu": 0.15
+    },
+    "group": "F7",
+    "key": "F7_mu_center_0.15",
+    "level": "0.15",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "mu": 0.55
+    },
+    "group": "F7",
+    "key": "F7_mu_center_0.55",
+    "level": "0.55",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "mu": 0.35
+    },
+    "group": "F7",
+    "key": "F7_mu_edge_0.35",
+    "level": "0.35",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "mu": 0.15
+    },
+    "group": "F7",
+    "key": "F7_mu_edge_0.15",
+    "level": "0.15",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "mu": 0.55
+    },
+    "group": "F7",
+    "key": "F7_mu_edge_0.55",
+    "level": "0.55",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "mu_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "shape": 1
+    },
+    "group": "F7",
+    "key": "F7_shape_center_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "shape": 0.75
+    },
+    "group": "F7",
+    "key": "F7_shape_center_0.75",
+    "level": "0.75",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "shape": 1.25
+    },
+    "group": "F7",
+    "key": "F7_shape_center_1.25",
+    "level": "1.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "shape": 1
+    },
+    "group": "F7",
+    "key": "F7_shape_edge_1",
+    "level": "1",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "shape": 0.75
+    },
+    "group": "F7",
+    "key": "F7_shape_edge_0.75",
+    "level": "0.75",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "shape": 1.25
+    },
+    "group": "F7",
+    "key": "F7_shape_edge_1.25",
+    "level": "1.25",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "shape_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "slip": 0
+    },
+    "group": "F7",
+    "key": "F7_slip_center_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "slip": -3
+    },
+    "group": "F7",
+    "key": "F7_slip_center_-3",
+    "level": "-3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": false,
+      "slip": 3
+    },
+    "group": "F7",
+    "key": "F7_slip_center_3",
+    "level": "3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_center",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "slip": 0
+    },
+    "group": "F7",
+    "key": "F7_slip_edge_0",
+    "level": "0",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "slip": -3
+    },
+    "group": "F7",
+    "key": "F7_slip_edge_-3",
+    "level": "-3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "fix_edge": true,
+      "slip": 3
+    },
+    "group": "F7",
+    "key": "F7_slip_edge_3",
+    "level": "3",
+    "methods": [
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 227,
+    "role": "test",
+    "series": "slip_edge",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 0
+    },
+    "group": "O",
+    "key": "O_gap0_0",
+    "level": "0",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap0",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 8
+    },
+    "group": "O",
+    "key": "O_gap0_8",
+    "level": "8",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap0",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 16
+    },
+    "group": "O",
+    "key": "O_gap0_16",
+    "level": "16",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap0",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 32
+    },
+    "group": "O",
+    "key": "O_gap0_32",
+    "level": "32",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap0",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 64
+    },
+    "group": "O",
+    "key": "O_gap0_64",
+    "level": "64",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap0",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 0
+    },
+    "group": "O",
+    "key": "O_gap1_0",
+    "level": "0",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 8
+    },
+    "group": "O",
+    "key": "O_gap1_8",
+    "level": "8",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 16
+    },
+    "group": "O",
+    "key": "O_gap1_16",
+    "level": "16",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 32
+    },
+    "group": "O",
+    "key": "O_gap1_32",
+    "level": "32",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 64
+    },
+    "group": "O",
+    "key": "O_gap1_64",
+    "level": "64",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "gap1",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 0,
+      "gap1": 0
+    },
+    "group": "O",
+    "key": "O_both_0",
+    "level": "0",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "both",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 8,
+      "gap1": 8
+    },
+    "group": "O",
+    "key": "O_both_8",
+    "level": "8",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "both",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 16,
+      "gap1": 16
+    },
+    "group": "O",
+    "key": "O_both_16",
+    "level": "16",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "both",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 32,
+      "gap1": 32
+    },
+    "group": "O",
+    "key": "O_both_32",
+    "level": "32",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "both",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap0": 64,
+      "gap1": 64
+    },
+    "group": "O",
+    "key": "O_both_64",
+    "level": "64",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "both",
+    "task": "window"
+  },
+  {
+    "config": {
+      "miss": 0
+    },
+    "group": "O",
+    "key": "O_miss_0",
+    "level": "0",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "miss",
+    "task": "window"
+  },
+  {
+    "config": {
+      "miss": 0.1
+    },
+    "group": "O",
+    "key": "O_miss_0.1",
+    "level": "0.1",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "miss",
+    "task": "window"
+  },
+  {
+    "config": {
+      "miss": 0.3
+    },
+    "group": "O",
+    "key": "O_miss_0.3",
+    "level": "0.3",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "miss",
+    "task": "window"
+  },
+  {
+    "config": {
+      "miss": 0.5
+    },
+    "group": "O",
+    "key": "O_miss_0.5",
+    "level": "0.5",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "miss",
+    "task": "window"
+  },
+  {
+    "config": {
+      "outlier": 0
+    },
+    "group": "O",
+    "key": "O_outlier_0",
+    "level": "0",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "outlier",
+    "task": "window"
+  },
+  {
+    "config": {
+      "outlier": 0.01
+    },
+    "group": "O",
+    "key": "O_outlier_0.01",
+    "level": "0.01",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "outlier",
+    "task": "window"
+  },
+  {
+    "config": {
+      "outlier": 0.05
+    },
+    "group": "O",
+    "key": "O_outlier_0.05",
+    "level": "0.05",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours",
+      "NoRobust"
+    ],
+    "n_per_seed": 512,
+    "panel": 228,
+    "role": "test",
+    "series": "outlier",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 12,
+      "residual": 0
+    },
+    "group": "I",
+    "key": "I_residual-base_00",
+    "level": "00",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 230,
+    "role": "test",
+    "series": "residual-base",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 1,
+      "residual": 0
+    },
+    "group": "I",
+    "key": "I_residual-base_01",
+    "level": "01",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 230,
+    "role": "test",
+    "series": "residual-base",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 12,
+      "residual": 1
+    },
+    "group": "I",
+    "key": "I_residual-base_10",
+    "level": "10",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 230,
+    "role": "test",
+    "series": "residual-base",
+    "task": "window"
+  },
+  {
+    "config": {
+      "base": 1,
+      "residual": 1
+    },
+    "group": "I",
+    "key": "I_residual-base_11",
+    "level": "11",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 230,
+    "role": "test",
+    "series": "residual-base",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.125,
+      "speed": 15
+    },
+    "group": "I",
+    "key": "I_exp-speed_00",
+    "level": "00",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 231,
+    "role": "test",
+    "series": "exp-speed",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 0.125,
+      "speed": 30
+    },
+    "group": "I",
+    "key": "I_exp-speed_01",
+    "level": "01",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 231,
+    "role": "test",
+    "series": "exp-speed",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 2,
+      "speed": 15
+    },
+    "group": "I",
+    "key": "I_exp-speed_10",
+    "level": "10",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 231,
+    "role": "test",
+    "series": "exp-speed",
+    "task": "window"
+  },
+  {
+    "config": {
+      "exp": 2,
+      "speed": 30
+    },
+    "group": "I",
+    "key": "I_exp-speed_11",
+    "level": "11",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 231,
+    "role": "test",
+    "series": "exp-speed",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 0,
+      "views": 2
+    },
+    "group": "I",
+    "key": "I_gap1-views_00",
+    "level": "00",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 232,
+    "role": "test",
+    "series": "gap1-views",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 0,
+      "views": 4
+    },
+    "group": "I",
+    "key": "I_gap1-views_01",
+    "level": "01",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 232,
+    "role": "test",
+    "series": "gap1-views",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 32,
+      "views": 2
+    },
+    "group": "I",
+    "key": "I_gap1-views_10",
+    "level": "10",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 232,
+    "role": "test",
+    "series": "gap1-views",
+    "task": "window"
+  },
+  {
+    "config": {
+      "gap1": 32,
+      "views": 4
+    },
+    "group": "I",
+    "key": "I_gap1-views_11",
+    "level": "11",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 232,
+    "role": "test",
+    "series": "gap1-views",
+    "task": "window"
+  },
+  {
+    "config": {
+      "angle": 10,
+      "cd": 0.507
+    },
+    "group": "I",
+    "key": "I_cd-angle_00",
+    "level": "00",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 233,
+    "role": "test",
+    "series": "cd-angle",
+    "task": "window"
+  },
+  {
+    "config": {
+      "angle": 25,
+      "cd": 0.507
+    },
+    "group": "I",
+    "key": "I_cd-angle_01",
+    "level": "01",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 233,
+    "role": "test",
+    "series": "cd-angle",
+    "task": "window"
+  },
+  {
+    "config": {
+      "angle": 10,
+      "cd": 0.6
+    },
+    "group": "I",
+    "key": "I_cd-angle_10",
+    "level": "10",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 233,
+    "role": "test",
+    "series": "cd-angle",
+    "task": "window"
+  },
+  {
+    "config": {
+      "angle": 25,
+      "cd": 0.6
+    },
+    "group": "I",
+    "key": "I_cd-angle_11",
+    "level": "11",
+    "methods": [
+      "Ours",
+      "B3matched"
+    ],
+    "n_per_seed": 512,
+    "panel": 233,
+    "role": "test",
+    "series": "cd-angle",
+    "task": "window"
+  },
+  {
+    "config": {
+      "anomaly": 1
+    },
+    "group": "X",
+    "key": "X_abnormal_flyover",
+    "level": "flyover",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 64,
+    "panel": 241,
+    "role": "test",
+    "series": "abnormal",
+    "task": "nonstandard"
+  },
+  {
+    "config": {
+      "anomaly": 2
+    },
+    "group": "X",
+    "key": "X_abnormal_misassociation",
+    "level": "misassociation",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 64,
+    "panel": 242,
+    "role": "test",
+    "series": "abnormal",
+    "task": "nonstandard"
+  },
+  {
+    "config": {
+      "anomaly": 3
+    },
+    "group": "X",
+    "key": "X_abnormal_two_contacts",
+    "level": "two_contacts",
+    "methods": [
+      "B1raw",
+      "B1",
+      "B2",
+      "B2clock",
+      "B3fixed",
+      "B3matched",
+      "Ours"
+    ],
+    "n_per_seed": 64,
+    "panel": 243,
+    "role": "test",
+    "series": "abnormal",
+    "task": "nonstandard"
+  }
+]

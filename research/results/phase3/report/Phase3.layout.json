@@ -1,0 +1,103 @@
+{
+  "report": [
+    {
+      "id": "s1",
+      "title": "哪些近线球应该交给人工复核？",
+      "fs": 15.4,
+      "free": 211,
+      "overflow": [],
+      "tables": 0
+    },
+    {
+      "id": "s2",
+      "title": "四类误差怎样传到同一个落点",
+      "fs": 15.4,
+      "free": 143,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s3",
+      "title": "用 18 万次重优化核对传播近似",
+      "fs": 15.4,
+      "free": 116,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s4",
+      "title": "校准样本只承担一项工作",
+      "fs": 15.4,
+      "free": 117,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s5",
+      "title": "面积缩小了，覆盖率也有变化",
+      "fs": 15.4,
+      "free": 103,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s6",
+      "title": "边缘区间有多宽？",
+      "fs": 15.4,
+      "free": 83,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s7",
+      "title": "换一批校准球，结果还会偏低吗？",
+      "fs": 15.4,
+      "free": 94,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s8",
+      "title": "时钟跳变和接触失配最危险",
+      "fs": 15.4,
+      "free": 180,
+      "overflow": [],
+      "tables": 0
+    },
+    {
+      "id": "s9",
+      "title": "覆盖率、面积与无解要放在一起看",
+      "fs": 15.4,
+      "free": 85,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s10",
+      "title": "多复核多少球，可以少判错多少次？",
+      "fs": 15.4,
+      "free": 104,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s11",
+      "title": "相同自动率下，三条曲线十分接近",
+      "fs": 15.4,
+      "free": 161,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s12",
+      "title": "从高置信错判追到原始帧",
+      "fs": 15.4,
+      "free": 86,
+      "overflow": [],
+      "tables": 1
+    }
+  ],
+  "valid_images": true,
+  "images": 6,
+  "links": 2
+}

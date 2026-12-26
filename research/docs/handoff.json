@@ -1,0 +1,19 @@
+{
+  "board_points": 12,
+  "calibrated": false,
+  "files": {
+    "board_projection.csv": "d956d812c3a68a9ec10850d62cfe1b84902bfb0fa1cb564a1e78a96a080d23c2",
+    "data_bridge.md": "71f7c4c6fc568822478e2866420ab9083cafed856c05ddce3c26d1dd6c49636d",
+    "interface.md": "12e2406f87e2ffb9e6d79de817a200e6709f3220603275b4d55a77420fd8d64f",
+    "real_capture_checklist.md": "ab7523351ba5dead148a115ac1462ee9450c0b5fa802b222d24b16c786a739ff",
+    "real_capture_log.csv": "efe226ee719774ea7010bda7c5736718a0d59556a77b0e37fd7122e0a0c75572",
+    "ue_hard_sample_manifest.json": "bde46b71fce5736d2a08068c764577fc17844db52aa9b3e12d3c1bab403fa107",
+    "ue_hard_sample_manifest.md": "48fcd26a2fefbcd84576054c9c7cec281f43cbbbd9457d636da616fb9b299791",
+    "ue_roundtrip.csv": "4497abbfcb15ad327f90890529010b6665e040269419073b84edd2cddf336ad2"
+  },
+  "operational": false,
+  "p1": "97deffe7b5951edc35ea1a999db656b4ef969fd190453b8c098b4bce34251771",
+  "run": "p234_v1",
+  "ue_rendered": false,
+  "verified_at": "2026-12-26T07:44:12.023+00:00"
+}

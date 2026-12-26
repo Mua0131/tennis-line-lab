@@ -1,0 +1,6120 @@
+{
+  "at": "2026-12-26T06:57:46.557+00:00",
+  "sources": {
+    "records/cal/Reference/732601/scores/Base_1000_0.npz": "f096ca4de943c2716a09c8410b74f1d7af5f38fd916b8140d3f52f0f334f0c11",
+    "records/cal/Reference/732601/scores/Base_2000_0.npz": "8bdbf226f32e8aa5c36df4587f478c7be97ed4d3767ecd4aef2fe5dd46ddedd4",
+    "records/cal/Reference/732601/scores/Base_4000_0.npz": "6c3f33206d3be0afc872db0c74f3178aab700ebf9ef1a1e1e59d342d23b9ce21",
+    "records/cal/Reference/732601/scores/Base_500_0.npz": "da84cb72a879d3419dea1091c234e533231c4046e56baac3d25986a9eb027998",
+    "records/cal/Reference/732601/scores/NoUpdate_1000_2000.npz": "f096ca4de943c2716a09c8410b74f1d7af5f38fd916b8140d3f52f0f334f0c11",
+    "records/cal/Reference/732601/scores/NoUpdate_1000_500.npz": "f096ca4de943c2716a09c8410b74f1d7af5f38fd916b8140d3f52f0f334f0c11",
+    "records/cal/Reference/732601/scores/NoUpdate_2000_1000.npz": "8bdbf226f32e8aa5c36df4587f478c7be97ed4d3767ecd4aef2fe5dd46ddedd4",
+    "records/cal/Reference/732601/scores/NoUpdate_2000_2000.npz": "8bdbf226f32e8aa5c36df4587f478c7be97ed4d3767ecd4aef2fe5dd46ddedd4",
+    "records/cal/Reference/732601/scores/NoUpdate_4000_2000.npz": "6c3f33206d3be0afc872db0c74f3178aab700ebf9ef1a1e1e59d342d23b9ce21",
+    "records/cal/Reference/732601/scores/NoUpdate_500_2000.npz": "da84cb72a879d3419dea1091c234e533231c4046e56baac3d25986a9eb027998",
+    "records/cal/Reference/732601/scores/NoUpdate_500_250.npz": "da84cb72a879d3419dea1091c234e533231c4046e56baac3d25986a9eb027998",
+    "records/cal/Reference/732601/scores/Random_1000_2000.npz": "359763d82a90c4705137e0a270a3516bc2a3ded54f2cfa05490f02fc6048ed20",
+    "records/cal/Reference/732601/scores/Random_1000_500.npz": "07d9bc89886f0f64168862b2c5b540327473599044d684f8732ff276b9312ce4",
+    "records/cal/Reference/732601/scores/Random_2000_1000.npz": "29314d5f96f566a53ead33cc18bc54e6e811fa33762578a745b40c72deed15c0",
+    "records/cal/Reference/732601/scores/Random_2000_2000.npz": "39262287e33fbda5a6f0966f62591f808318c4b1374204be8e34e7bd6586afda",
+    "records/cal/Reference/732601/scores/Random_4000_2000.npz": "b470919a724568070fbd9eddeb225692f42fd2f222d97a60db3a317b6ab3301b",
+    "records/cal/Reference/732601/scores/Random_500_2000.npz": "3b775e883093b45dda46f9bcb78b2fd4954a705567e62b48fffd5f82ef1fe7f9",
+    "records/cal/Reference/732601/scores/Random_500_250.npz": "416c27de213a5862b9a30ed50a8fc82bd9c7924839cbab7552423476fe890b42",
+    "records/cal/Reference/732601/scores/Stratified_1000_2000.npz": "0b18383b6fe75f9fcc0d19020557a0290a02e62ecec5c485120a40bfc428883b",
+    "records/cal/Reference/732601/scores/Stratified_1000_500.npz": "84bb0c33c9689b01e12ebd1e032184fa6f98999aa0cb6e4560656b3c8891dfac",
+    "records/cal/Reference/732601/scores/Stratified_2000_1000.npz": "decd023928ce76d27cbf68f6a66e370b8d35565c51b0ae36dfd5055f67697431",
+    "records/cal/Reference/732601/scores/Stratified_2000_2000.npz": "d54e039ae7bfcfe85e79c8ac608bbc9ba163f4b990e63f9c11794d303bc8477b",
+    "records/cal/Reference/732601/scores/Stratified_4000_2000.npz": "cfb3e287c74fc4337ec65dfcbbebc718d38c86a18443b6170362ca30deb315d2",
+    "records/cal/Reference/732601/scores/Stratified_500_2000.npz": "19a7b0065a00f075ec57ba0f625898de9b533db9f839f8370b1bccac6d4af249",
+    "records/cal/Reference/732601/scores/Stratified_500_250.npz": "4badc56fddc0412c132718165f045a86ff145833e3949b5227d4a13d1dd9428c",
+    "records/cal/Reference/732601/scores/Targeted_1000_2000.npz": "c4e230110228b5d265948b57a7959a685097dcc7f1c19f6a5f066d769d50c568",
+    "records/cal/Reference/732601/scores/Targeted_1000_500.npz": "9090062ef33646c5d1ae80dcd8268773f9e27e70fe089bef8323ccc5a72d287a",
+    "records/cal/Reference/732601/scores/Targeted_2000_1000.npz": "c88122115a2734ce0ef8ee3b58895a5adaba265c246dd73e34f0a321ba74c610",
+    "records/cal/Reference/732601/scores/Targeted_2000_2000.npz": "dfadb42c13e9c094aded0269eb062d58b40c8611c98c52d9f9432c7149223717",
+    "records/cal/Reference/732601/scores/Targeted_4000_2000.npz": "1cd8cd2cc55274ada56cb596fbed8ba221b8d7bdc477de07f9b1c26d70989e31",
+    "records/cal/Reference/732601/scores/Targeted_500_2000.npz": "5ecd3fb3b03077f2c89d96d4927b576fffb0ba1c5a2d234bc5e2a73e4f52307b",
+    "records/cal/Reference/732601/scores/Targeted_500_250.npz": "3e56fc0916766a1bb3d5920e3faf996591fb1fecd3090b8c306d51f1f0af3a6f",
+    "records/cal/Reference/732602/scores/Base_1000_0.npz": "23e68229c72c63b6d360c0e8e013f8ee3bdbda5cd7489ac875bd1989b11115d7",
+    "records/cal/Reference/732602/scores/Base_2000_0.npz": "a03f8d973de26a53e0e677d0bbbd22260ba6727f6f37fdcff96591d4e8116104",
+    "records/cal/Reference/732602/scores/Base_4000_0.npz": "64f13919f3368b8ce84d5261efbfc4b9aeb88193761cc32de8a696d9a3158809",
+    "records/cal/Reference/732602/scores/Base_500_0.npz": "38cef618e320451b05e82a6a41cd244589d40f9d7fe40bdb94cac5a3cdeb2130",
+    "records/cal/Reference/732602/scores/NoUpdate_1000_2000.npz": "23e68229c72c63b6d360c0e8e013f8ee3bdbda5cd7489ac875bd1989b11115d7",
+    "records/cal/Reference/732602/scores/NoUpdate_1000_500.npz": "23e68229c72c63b6d360c0e8e013f8ee3bdbda5cd7489ac875bd1989b11115d7",
+    "records/cal/Reference/732602/scores/NoUpdate_2000_1000.npz": "a03f8d973de26a53e0e677d0bbbd22260ba6727f6f37fdcff96591d4e8116104",
+    "records/cal/Reference/732602/scores/NoUpdate_2000_2000.npz": "a03f8d973de26a53e0e677d0bbbd22260ba6727f6f37fdcff96591d4e8116104",
+    "records/cal/Reference/732602/scores/NoUpdate_4000_2000.npz": "64f13919f3368b8ce84d5261efbfc4b9aeb88193761cc32de8a696d9a3158809",
+    "records/cal/Reference/732602/scores/NoUpdate_500_2000.npz": "38cef618e320451b05e82a6a41cd244589d40f9d7fe40bdb94cac5a3cdeb2130",
+    "records/cal/Reference/732602/scores/NoUpdate_500_250.npz": "38cef618e320451b05e82a6a41cd244589d40f9d7fe40bdb94cac5a3cdeb2130",
+    "records/cal/Reference/732602/scores/Random_1000_2000.npz": "130eae5b61c514db66c89971f69b546e298ecf35eac6c0e9529ef7f9d19d08e1",
+    "records/cal/Reference/732602/scores/Random_1000_500.npz": "32ecbdf9f4eff924611514aa171273abfc005433821ea7f62a0f2fb2d095a7ff",
+    "records/cal/Reference/732602/scores/Random_2000_1000.npz": "4cc7cf88c38bba5c708c769cb98da0a7933f3531704b720b3232b464454b05cd",
+    "records/cal/Reference/732602/scores/Random_2000_2000.npz": "46c42620279eb790c1f82c10038f88cce042b7441c61fa2d09dbba3c1ab24478",
+    "records/cal/Reference/732602/scores/Random_4000_2000.npz": "b4f16469485491bcc099a3c1bf0d288bca19f38a4ed4988e44c71894d3b82717",
+    "records/cal/Reference/732602/scores/Random_500_2000.npz": "761145184b581fdfd33498828fa990d284e2efe32158f238293cf7dd50eff7a5",
+    "records/cal/Reference/732602/scores/Random_500_250.npz": "be5b4af90966c94397cc823a74775277569d21bd0c1313d1c2b5b3a3ca14ce25",
+    "records/cal/Reference/732602/scores/Stratified_1000_2000.npz": "c2121f45a2a7c21c165015519b7a4cfa5d3677dd492eaac597fb948ea63938fd",
+    "records/cal/Reference/732602/scores/Stratified_1000_500.npz": "4dbc919d61849de58dde3776e92aa3be72ac4e2cc79b92bfc1278cfd2e0bd0b4",
+    "records/cal/Reference/732602/scores/Stratified_2000_1000.npz": "a6a78408630f202df4ca84c41ec5892e52cab8e0a933bc2968f1abdc61185952",
+    "records/cal/Reference/732602/scores/Stratified_2000_2000.npz": "f6a0b0c1303f399682214f0b3acf5711e00cb2bdeceffffa45eadbf484680d4d",
+    "records/cal/Reference/732602/scores/Stratified_4000_2000.npz": "b32ec02c8001037f30b0709a05ff8a11b17958a8f886e2d7463004e790a10c90",
+    "records/cal/Reference/732602/scores/Stratified_500_2000.npz": "c6077f86e148d9385f31439fae6a152b105338e4cecc4738a84b1af325c49294",
+    "records/cal/Reference/732602/scores/Stratified_500_250.npz": "d80dd3faac98f77aa67e11fc599ad52b5bc1215f054d35e84a67104d5a455128",
+    "records/cal/Reference/732602/scores/Targeted_1000_2000.npz": "059b27d57a4896792778cb0835d49eb28e0c07ad90b995051207ac901808eda2",
+    "records/cal/Reference/732602/scores/Targeted_1000_500.npz": "26ffa8c6a43fd1655cfd3c00af07b88a63746810156d570c57b69843afe97483",
+    "records/cal/Reference/732602/scores/Targeted_2000_1000.npz": "dac1ffea1f4ce02add094a94cc5f33ee3729ae6aaad2504e6a88a1bd04efd44c",
+    "records/cal/Reference/732602/scores/Targeted_2000_2000.npz": "a7a0e5837bceb7a62443ae5eeff7818f108e2e1a8685d3496d3f58b560b8ec2f",
+    "records/cal/Reference/732602/scores/Targeted_4000_2000.npz": "b7700d6f4c80ad715bf258305edb79c76386edcf81bc00043975a93f5cc91cee",
+    "records/cal/Reference/732602/scores/Targeted_500_2000.npz": "c700209b84e1aa5f5945517c88794eb2ae2ab19c4b47c051d885ac8ee24e978a",
+    "records/cal/Reference/732602/scores/Targeted_500_250.npz": "3b657972008da4e8234253c601de661298353c6eba8fcf8368144d901ee636ee",
+    "records/cal/Reference/732603/scores/Base_1000_0.npz": "8f16e195008b68dcbeb95f9a3b2d133de9313dff42bab7ccf313e7af21e90a3a",
+    "records/cal/Reference/732603/scores/Base_2000_0.npz": "a3e074eb245d146a06954d24f4b1d6c96d6b629291363670176a4c4bffbc5945",
+    "records/cal/Reference/732603/scores/Base_4000_0.npz": "f0bbc8ad255bf52f30e2adde608599547bd52548d8ba3f1e3ed441c8b6867fe6",
+    "records/cal/Reference/732603/scores/Base_500_0.npz": "833d379335867e121ea479c256c1e8b11dd6971671397bb2289bccfe0ac3436a",
+    "records/cal/Reference/732603/scores/NoUpdate_1000_2000.npz": "8f16e195008b68dcbeb95f9a3b2d133de9313dff42bab7ccf313e7af21e90a3a",
+    "records/cal/Reference/732603/scores/NoUpdate_1000_500.npz": "8f16e195008b68dcbeb95f9a3b2d133de9313dff42bab7ccf313e7af21e90a3a",
+    "records/cal/Reference/732603/scores/NoUpdate_2000_1000.npz": "a3e074eb245d146a06954d24f4b1d6c96d6b629291363670176a4c4bffbc5945",
+    "records/cal/Reference/732603/scores/NoUpdate_2000_2000.npz": "a3e074eb245d146a06954d24f4b1d6c96d6b629291363670176a4c4bffbc5945",
+    "records/cal/Reference/732603/scores/NoUpdate_4000_2000.npz": "f0bbc8ad255bf52f30e2adde608599547bd52548d8ba3f1e3ed441c8b6867fe6",
+    "records/cal/Reference/732603/scores/NoUpdate_500_2000.npz": "833d379335867e121ea479c256c1e8b11dd6971671397bb2289bccfe0ac3436a",
+    "records/cal/Reference/732603/scores/NoUpdate_500_250.npz": "833d379335867e121ea479c256c1e8b11dd6971671397bb2289bccfe0ac3436a",
+    "records/cal/Reference/732603/scores/Random_1000_2000.npz": "de2e30428e6776d033e9b35e02b13b602143d93a55d2fa9322d93ea420ca2ffd",
+    "records/cal/Reference/732603/scores/Random_1000_500.npz": "47255ce1493fe314c4f056e3b1f0361f9ce09e654971f391f5105784d383b9ce",
+    "records/cal/Reference/732603/scores/Random_2000_1000.npz": "35efd7958247d86f60a4666ffbcfb77293cc8d5c54cc52ba3b150ae53655ce0c",
+    "records/cal/Reference/732603/scores/Random_2000_2000.npz": "60148ae0c88000e8535d5cd7e58fe9b16d46b23cef2102de3d8979e818c087f2",
+    "records/cal/Reference/732603/scores/Random_4000_2000.npz": "1b630dfe0f4b91c7981fbefe7f8bd3d87119ce410ab7fdaedf7bcd59440e36ad",
+    "records/cal/Reference/732603/scores/Random_500_2000.npz": "f38be7a00be827c55f687e4eb4016fd9dd53ca564af4cd5abe0d5b714c5588cb",
+    "records/cal/Reference/732603/scores/Random_500_250.npz": "ca878d58d88649fb9d60d79b5b0a186a43e5b932dd6ff87fe6835534761a51f7",
+    "records/cal/Reference/732603/scores/Stratified_1000_2000.npz": "78f1dd040a6e8ea4e5d7ce39298153bb3c508bf87cfa3f6ea20774170dc44a12",
+    "records/cal/Reference/732603/scores/Stratified_1000_500.npz": "58cc62690a2dd908351756c7e8cc4b348d5f4fc49358d619abe265634c3cf341",
+    "records/cal/Reference/732603/scores/Stratified_2000_1000.npz": "f0556cdb586a960f5014b7f7ffecc389be8706988aaacadb64b589cb946eff55",
+    "records/cal/Reference/732603/scores/Stratified_2000_2000.npz": "9d19840d3208f7c850e11fb26ec277020dab4bb6eb7935c402324fda8f647169",
+    "records/cal/Reference/732603/scores/Stratified_4000_2000.npz": "7ac91f6cdf2aae5787cf50d44b95037020e5614c0940654c3e62a507a7f1e8ca",
+    "records/cal/Reference/732603/scores/Stratified_500_2000.npz": "37a9b0d9de638cfe66c1c92c0b60f474e8874b567730b875873bfbfc76b7be8e",
+    "records/cal/Reference/732603/scores/Stratified_500_250.npz": "6425ea9dfd62f311ca888998bd00afcf799f95ba90bc0a7e7cac7e60808fa219",
+    "records/cal/Reference/732603/scores/Targeted_1000_2000.npz": "306b87d793dd02d14899af323d44c023a60407a96da2b59fbfc777b69db6d4c0",
+    "records/cal/Reference/732603/scores/Targeted_1000_500.npz": "3907af9c131f6df4da336935c13ca464a7aa5269c65a06b04816859d901e4685",
+    "records/cal/Reference/732603/scores/Targeted_2000_1000.npz": "6d01a6acffa5a52f9782a2723b2a036a2f8658ed9bff94c823922c96bdc84961",
+    "records/cal/Reference/732603/scores/Targeted_2000_2000.npz": "0f4cd97bd2a3a746ff04b89614388d675342d301829ecb56c9679d1c6d09d011",
+    "records/cal/Reference/732603/scores/Targeted_4000_2000.npz": "2932632c9eaf9903aa1ae84bf23f4119c0453a5e40cc36466b4e0aa5941cd93d",
+    "records/cal/Reference/732603/scores/Targeted_500_2000.npz": "3a716f24a70442855b63c78bffde1290e2baf795ef6a1fdb1c9f24b3b8feab99",
+    "records/cal/Reference/732603/scores/Targeted_500_250.npz": "3e3083506539c07495d1407d945542085693dd3ff1736014d8c7493d0b784199"
+  },
+  "thresholds": {
+    "Base_1000_0": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.57956894872493
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.618701488508348
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.12705537013948
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7386150310972175
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.311974618151119
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9162929815195295
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.21693164504104
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3907739109653883
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144744638065367,
+          "fixed_band": 10.287509373745579,
+          "n": 984,
+          "xy_scale": 7.038400709383591
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.76129129606078
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.632614755751125
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.365393859381832
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.87187579039254
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.203361528596927
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9524153199429195
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05144688801715
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5391827211054827
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971186055304079,
+          "fixed_band": 9.739994579274665,
+          "n": 987,
+          "xy_scale": 7.34145510458662
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.49361323451388
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6020119166457716
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.545653238216355
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6991786619153832
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.656587009302653
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.957045281776532
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.491619025836652
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2762732161091033
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.937227754224665,
+          "fixed_band": 10.575203696593597,
+          "n": 976,
+          "xy_scale": 6.937736078976265
+        }
+      }
+    },
+    "Base_2000_0": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.559234531031294
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.623488651787788
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.095344982650317
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.735206113081379
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.365055293604351
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.92038190418762
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.272422124216746
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3828474755843754
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145395668249319,
+          "fixed_band": 10.351187927250322,
+          "n": 984,
+          "xy_scale": 7.037104725960547
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.77376285338741
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6305423767941507
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.454163264974255
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.871533359006244
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.221010177783675
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.946665495478368
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.053311032086604
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.536611502033957
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971819438941684,
+          "fixed_band": 9.741474390735103,
+          "n": 987,
+          "xy_scale": 7.344475667297038
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.48814924253641
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6056129028498756
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.60007790964771
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.700148396788126
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.688461917556433
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.955769421626985
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.51307677915868
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2786303807757333
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.941850496632121,
+          "fixed_band": 10.595130128074967,
+          "n": 976,
+          "xy_scale": 6.949392303520589
+        }
+      }
+    },
+    "Base_4000_0": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.568688244070389
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6209225092954145
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.10890790244303
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7319048290245784
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.348393477451118
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9219050400327191
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.25935754522468
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3853444373939556
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.142949266955744,
+          "fixed_band": 10.301728726989547,
+          "n": 984,
+          "xy_scale": 7.033542292162964
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.777532597565518
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6276808343379252
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.45811213797228
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.869980493518533
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.220407183488236
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.944403876593037
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.063210856927938
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5349143182934837
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.972333494914348,
+          "fixed_band": 9.76066145110641,
+          "n": 987,
+          "xy_scale": 7.344226521261756
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.486241383285702
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6088095899224533
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.61621363703011
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.7007181193852645
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.678396795820266
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9553836197485654
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.530650937188543
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.28079432411564
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94282094748052,
+          "fixed_band": 10.60032001011388,
+          "n": 976,
+          "xy_scale": 6.95018393837563
+        }
+      }
+    },
+    "Base_500_0": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 11.586472404679526
+            },
+            "EdgeCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.6179746994051563
+            },
+            "EuclideanCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 16.126843266554825
+            },
+            "MahalanobisCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 2.736749121580076
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 14.30785260965071
+            },
+            "EdgeCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.9151951113154297
+            },
+            "EuclideanCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 19.21541701877785
+            },
+            "MahalanobisCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 3.395452475501669
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.140317817670205,
+          "fixed_band": 10.297585831771524,
+          "n": 984,
+          "xy_scale": 7.029987229320529
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.684354658211326
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6326555219145988
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.374809634760037
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8707023382057417
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.147429567216138
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9549373241575536
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 19.983321356257612
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5282810760195686
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.969983518214137,
+          "fixed_band": 9.807473479324194,
+          "n": 987,
+          "xy_scale": 7.333334557450434
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.423797588676843
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6029154653042468
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.528767514925343
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6949732856006015
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.609838551218049
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9618408867842052
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.45522164593621
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2733891845963923
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.932847973318634,
+          "fixed_band": 10.547415925237274,
+          "n": 976,
+          "xy_scale": 6.93093900019379
+        }
+      }
+    },
+    "NoUpdate_1000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.57956894872493
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.618701488508348
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.12705537013948
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7386150310972175
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.311974618151119
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9162929815195295
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.21693164504104
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3907739109653883
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144744638065367,
+          "fixed_band": 10.287509373745579,
+          "n": 984,
+          "xy_scale": 7.038400709383591
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.76129129606078
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.632614755751125
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.365393859381832
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.87187579039254
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.203361528596927
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9524153199429195
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05144688801715
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5391827211054827
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971186055304079,
+          "fixed_band": 9.739994579274665,
+          "n": 987,
+          "xy_scale": 7.34145510458662
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.49361323451388
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6020119166457716
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.545653238216355
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6991786619153832
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.656587009302653
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.957045281776532
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.491619025836652
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2762732161091033
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.937227754224665,
+          "fixed_band": 10.575203696593597,
+          "n": 976,
+          "xy_scale": 6.937736078976265
+        }
+      }
+    },
+    "NoUpdate_1000_500": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.57956894872493
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.618701488508348
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.12705537013948
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7386150310972175
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.311974618151119
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9162929815195295
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.21693164504104
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3907739109653883
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144744638065367,
+          "fixed_band": 10.287509373745579,
+          "n": 984,
+          "xy_scale": 7.038400709383591
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.76129129606078
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.632614755751125
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.365393859381832
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.87187579039254
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.203361528596927
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9524153199429195
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05144688801715
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5391827211054827
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971186055304079,
+          "fixed_band": 9.739994579274665,
+          "n": 987,
+          "xy_scale": 7.34145510458662
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.49361323451388
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6020119166457716
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.545653238216355
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6991786619153832
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.656587009302653
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.957045281776532
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.491619025836652
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2762732161091033
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.937227754224665,
+          "fixed_band": 10.575203696593597,
+          "n": 976,
+          "xy_scale": 6.937736078976265
+        }
+      }
+    },
+    "NoUpdate_2000_1000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.559234531031294
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.623488651787788
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.095344982650317
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.735206113081379
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.365055293604351
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.92038190418762
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.272422124216746
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3828474755843754
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145395668249319,
+          "fixed_band": 10.351187927250322,
+          "n": 984,
+          "xy_scale": 7.037104725960547
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.77376285338741
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6305423767941507
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.454163264974255
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.871533359006244
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.221010177783675
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.946665495478368
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.053311032086604
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.536611502033957
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971819438941684,
+          "fixed_band": 9.741474390735103,
+          "n": 987,
+          "xy_scale": 7.344475667297038
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.48814924253641
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6056129028498756
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.60007790964771
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.700148396788126
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.688461917556433
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.955769421626985
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.51307677915868
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2786303807757333
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.941850496632121,
+          "fixed_band": 10.595130128074967,
+          "n": 976,
+          "xy_scale": 6.949392303520589
+        }
+      }
+    },
+    "NoUpdate_2000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.559234531031294
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.623488651787788
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.095344982650317
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.735206113081379
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.365055293604351
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.92038190418762
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.272422124216746
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3828474755843754
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145395668249319,
+          "fixed_band": 10.351187927250322,
+          "n": 984,
+          "xy_scale": 7.037104725960547
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.77376285338741
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6305423767941507
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.454163264974255
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.871533359006244
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.221010177783675
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.946665495478368
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.053311032086604
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.536611502033957
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971819438941684,
+          "fixed_band": 9.741474390735103,
+          "n": 987,
+          "xy_scale": 7.344475667297038
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.48814924253641
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6056129028498756
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.60007790964771
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.700148396788126
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.688461917556433
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.955769421626985
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.51307677915868
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2786303807757333
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.941850496632121,
+          "fixed_band": 10.595130128074967,
+          "n": 976,
+          "xy_scale": 6.949392303520589
+        }
+      }
+    },
+    "NoUpdate_4000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.568688244070389
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6209225092954145
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.10890790244303
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7319048290245784
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.348393477451118
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9219050400327191
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.25935754522468
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3853444373939556
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.142949266955744,
+          "fixed_band": 10.301728726989547,
+          "n": 984,
+          "xy_scale": 7.033542292162964
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.777532597565518
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6276808343379252
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.45811213797228
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.869980493518533
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.220407183488236
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.944403876593037
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.063210856927938
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5349143182934837
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.972333494914348,
+          "fixed_band": 9.76066145110641,
+          "n": 987,
+          "xy_scale": 7.344226521261756
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.486241383285702
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6088095899224533
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.61621363703011
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.7007181193852645
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.678396795820266
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9553836197485654
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.530650937188543
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.28079432411564
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94282094748052,
+          "fixed_band": 10.60032001011388,
+          "n": 976,
+          "xy_scale": 6.95018393837563
+        }
+      }
+    },
+    "NoUpdate_500_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 11.586472404679526
+            },
+            "EdgeCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.6179746994051563
+            },
+            "EuclideanCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 16.126843266554825
+            },
+            "MahalanobisCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 2.736749121580076
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 14.30785260965071
+            },
+            "EdgeCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.9151951113154297
+            },
+            "EuclideanCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 19.21541701877785
+            },
+            "MahalanobisCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 3.395452475501669
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.140317817670205,
+          "fixed_band": 10.297585831771524,
+          "n": 984,
+          "xy_scale": 7.029987229320529
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.684354658211326
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6326555219145988
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.374809634760037
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8707023382057417
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.147429567216138
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9549373241575536
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 19.983321356257612
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5282810760195686
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.969983518214137,
+          "fixed_band": 9.807473479324194,
+          "n": 987,
+          "xy_scale": 7.333334557450434
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.423797588676843
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6029154653042468
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.528767514925343
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6949732856006015
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.609838551218049
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9618408867842052
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.45522164593621
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2733891845963923
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.932847973318634,
+          "fixed_band": 10.547415925237274,
+          "n": 976,
+          "xy_scale": 6.93093900019379
+        }
+      }
+    },
+    "NoUpdate_500_250": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 11.586472404679526
+            },
+            "EdgeCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.6179746994051563
+            },
+            "EuclideanCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 16.126843266554825
+            },
+            "MahalanobisCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 2.736749121580076
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 14.30785260965071
+            },
+            "EdgeCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.9151951113154297
+            },
+            "EuclideanCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 19.21541701877785
+            },
+            "MahalanobisCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 3.395452475501669
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.140317817670205,
+          "fixed_band": 10.297585831771524,
+          "n": 984,
+          "xy_scale": 7.029987229320529
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.684354658211326
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6326555219145988
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.374809634760037
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8707023382057417
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.147429567216138
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9549373241575536
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 19.983321356257612
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5282810760195686
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.969983518214137,
+          "fixed_band": 9.807473479324194,
+          "n": 987,
+          "xy_scale": 7.333334557450434
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.423797588676843
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6029154653042468
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.528767514925343
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6949732856006015
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.609838551218049
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9618408867842052
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.45522164593621
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2733891845963923
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.932847973318634,
+          "fixed_band": 10.547415925237274,
+          "n": 976,
+          "xy_scale": 6.93093900019379
+        }
+      }
+    },
+    "Random_1000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.576810607038357
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6210121821951267
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.125715145479905
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.732094961851291
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.3352893592852
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9234722208373196
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.250496686552907
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.4012422092612207
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146850995313071,
+          "fixed_band": 10.319711689315023,
+          "n": 984,
+          "xy_scale": 7.037867440476765
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.761080321217948
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.62862574106822
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.46316962968605
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8728737923328094
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.219996254736875
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9448343087785787
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05767477323857
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5339178806569356
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.975231862753438,
+          "fixed_band": 9.770977151738654,
+          "n": 987,
+          "xy_scale": 7.348358405841494
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.502747131794223
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.605265339669188
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.596344895536228
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6959770442289415
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.676442160765342
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9567280938428113
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.529830065244088
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2782387641182393
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.945319646440918,
+          "fixed_band": 10.604271713450869,
+          "n": 976,
+          "xy_scale": 6.947021032225121
+        }
+      }
+    },
+    "Random_1000_500": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.585610877202543
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6178862026310432
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.110890519189358
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7379320752756615
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.334958928336244
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.920914419996628
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.262870161671657
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.396147230249866
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145487831353841,
+          "fixed_band": 10.286297793493205,
+          "n": 984,
+          "xy_scale": 7.037263645927881
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.787236170039579
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6309909508303693
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.45349256577816
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8689593687858195
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.215935454482533
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9461321794625552
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.031467267701373
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.542348025323099
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971552173443343,
+          "fixed_band": 9.747760228289524,
+          "n": 987,
+          "xy_scale": 7.3428378291701035
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.489697386928801
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6078569794670794
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.586648102488663
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.697324263458851
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.686717645595703
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9573686058632072
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.504929707590364
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2774687223948957
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.941335911432574,
+          "fixed_band": 10.590664767476348,
+          "n": 976,
+          "xy_scale": 6.942507810288259
+        }
+      }
+    },
+    "Random_2000_1000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.579434888439025
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6170112284395652
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.13944625301133
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7351116001787736
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.35282374088954
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.918446481151852
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.256913072451358
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3912018251781535
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146562147291043,
+          "fixed_band": 10.359967578961104,
+          "n": 984,
+          "xy_scale": 7.036646397977154
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.7663247174912
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.628133710065092
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.451275440074312
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.869941608196916
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.224140204029235
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9436378326334667
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.06340146635437
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.535034545698425
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.972707848933189,
+          "fixed_band": 9.771614042693342,
+          "n": 987,
+          "xy_scale": 7.346305456938268
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.488612892772727
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6097154935807858
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.612668378842029
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.7028525063012063
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.688006316464122
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9575256704101152
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.52201704103518
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2820289482602085
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94501462563203,
+          "fixed_band": 10.603905182074465,
+          "n": 976,
+          "xy_scale": 6.9515580755923585
+        }
+      }
+    },
+    "Random_2000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.566174215119046
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.619443553179369
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.132603728713786
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.734378061339775
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.349600971418683
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9193031242930503
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.261073768246998
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3950333996535207
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146794954821558,
+          "fixed_band": 10.34185095567394,
+          "n": 984,
+          "xy_scale": 7.037497890498952
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.780985046830395
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627412039098396
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.46380811371726
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8724945636502843
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.206561001457658
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.943758869589638
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.08677712086863
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5323839512268655
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.974554300607593,
+          "fixed_band": 9.773711189661721,
+          "n": 987,
+          "xy_scale": 7.348147088262832
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.489332572363036
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6061123162429718
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.573662479656534
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.7003464859881863
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.68043832996156
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9552930415653773
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.53069210334453
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.280029693902758
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.945563421501911,
+          "fixed_band": 10.606714398289263,
+          "n": 976,
+          "xy_scale": 6.950365761522796
+        }
+      }
+    },
+    "Random_4000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.569528316338458
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.621793066639458
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.145497176266097
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.731085517134984
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.340680028823751
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9207021012636698
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.255514537870198
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3926222586156136
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144663422419957,
+          "fixed_band": 10.312830940980058,
+          "n": 984,
+          "xy_scale": 7.0349849356695575
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.783288252445095
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6267100592961596
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.459119533947593
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.871173036576068
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.216536085808123
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9422447088327708
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.071530841708427
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.531865621185082
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.9740055310135505,
+          "fixed_band": 9.776236560595166,
+          "n": 987,
+          "xy_scale": 7.346747772002369
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.487343097734637
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6050555821873718
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.61634678352279
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6994806202400587
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.681564521890607
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9552262645842668
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.53655623423396
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.280967316098244
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94501944233417,
+          "fixed_band": 10.606598588749325,
+          "n": 976,
+          "xy_scale": 6.95061004942621
+        }
+      }
+    },
+    "Random_500_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.571996845259724
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6188968848352665
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.138271798262387
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7323166337609437
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.312870736661193
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9255800363998337
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.247625012136986
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.4041453992954884
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146486333029812,
+          "fixed_band": 10.330756272154845,
+          "n": 984,
+          "xy_scale": 7.036104312742389
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.758431197639474
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6275389867725893
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.454485703342378
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.873994725492282
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.212413116422685
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9408136589404017
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.063658661341577
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.533725469539281
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.975688191442598,
+          "fixed_band": 9.778540865317183,
+          "n": 987,
+          "xy_scale": 7.348020457735364
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.495428523284362
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6055372461548059
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.601481257104572
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6963504069332633
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.669497614420461
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9568734889443076
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.52769909646975
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.278309086469619
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.945900339050535,
+          "fixed_band": 10.60210350810115,
+          "n": 976,
+          "xy_scale": 6.947475980224261
+        }
+      }
+    },
+    "Random_500_250": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 11.59924946283028
+            },
+            "EdgeCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.62102264464072
+            },
+            "EuclideanCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 16.151123764582003
+            },
+            "MahalanobisCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 2.733124650961887
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 14.301554106438335
+            },
+            "EdgeCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.9227051327212028
+            },
+            "EuclideanCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 19.246925471058976
+            },
+            "MahalanobisCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 3.402357430548943
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.141742412744455,
+          "fixed_band": 10.29741098932424,
+          "n": 984,
+          "xy_scale": 7.028904464853963
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.714684254360035
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6336151451348917
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.407411926254643
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8700791591840433
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.191714671632488
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9494082836811455
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 19.956335145402146
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5465324297170255
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971897887021539,
+          "fixed_band": 9.77276549809736,
+          "n": 987,
+          "xy_scale": 7.33593867866728
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.451530216248944
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6054276947023811
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.537573159214656
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6962523547830615
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.64366444660454
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9599335817234966
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.49002522956704
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2740837056768552
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.9363800057558755,
+          "fixed_band": 10.563649202308083,
+          "n": 976,
+          "xy_scale": 6.9346810577425195
+        }
+      }
+    },
+    "Stratified_1000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.589715060491516
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6191967817379476
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.129617104062575
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7322501384225424
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.334731205742749
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9224671548061905
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.190304441612383
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3965422845996507
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144233097486722,
+          "fixed_band": 10.26395779307978,
+          "n": 984,
+          "xy_scale": 7.033548099810635
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.710702135324214
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6265610743759211
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.358348471654235
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.869671936538627
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.208297792001973
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9437493271390096
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.035514730043914
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5339624568079495
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.9707300215274275,
+          "fixed_band": 9.81718007438989,
+          "n": 987,
+          "xy_scale": 7.339798168206486
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.48299210932201
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6061841028968074
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.585098449292147
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6992397156644365
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.676854408570888
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.959792646777005
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.513043952960512
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.27831689853631
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.941220250567375,
+          "fixed_band": 10.60709016725802,
+          "n": 976,
+          "xy_scale": 6.943911267302058
+        }
+      }
+    },
+    "Stratified_1000_500": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.589933776814428
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6223449878679235
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.08402159722258
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7365188535513854
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.318377288850305
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9238556446561081
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.26520984890981
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3874469764562205
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146358812669915,
+          "fixed_band": 10.26400542692005,
+          "n": 984,
+          "xy_scale": 7.036173792821774
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.729763787642963
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6294569878126686
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.400192795914094
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8690916025206383
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.208343560300346
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9418010901414173
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.0307156692216
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5361005668917227
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.970814621073204,
+          "fixed_band": 9.806852405765596,
+          "n": 987,
+          "xy_scale": 7.341818645163404
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.522170433483609
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.600991203161183
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.565171962205843
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.699853008915992
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.664177021484802
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9555819633904281
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.505298657396647
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2762053566119795
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.938847645342854,
+          "fixed_band": 10.582313468545646,
+          "n": 976,
+          "xy_scale": 6.940719977290655
+        }
+      }
+    },
+    "Stratified_2000_1000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.58414264297053
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6207406446362012
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.119607142308446
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7364512889947403
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.344574988988654
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9224787845069538
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.218379485534967
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3883905517789064
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.146351546785857,
+          "fixed_band": 10.303546728019562,
+          "n": 984,
+          "xy_scale": 7.036834913354989
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.771359664516313
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627589644763788
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.42375760245586
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.875512028900802
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.209031118233323
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.941960601788806
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.07575239542319
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.532945316625219
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971876364076028,
+          "fixed_band": 9.778172975158252,
+          "n": 987,
+          "xy_scale": 7.343721583491491
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.484912099647055
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6051313998190615
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.614280078240952
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.695847015417769
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.669115293362024
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9545961862752887
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.51164052964057
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2773349678552575
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.940636451297641,
+          "fixed_band": 10.588444754445522,
+          "n": 976,
+          "xy_scale": 6.9457576987596505
+        }
+      }
+    },
+    "Stratified_2000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.58255733704905
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.617856377054071
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.130946846126403
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7311940396065113
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.34608604547763
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9222007151602842
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.19198210002109
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.391755698375388
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.144985604560278,
+          "fixed_band": 10.295046781748356,
+          "n": 984,
+          "xy_scale": 7.034547136734072
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.719174541244659
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6270123872750089
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.3998781171348
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8745095810539487
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.21254523331441
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.941140524310948
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05525431743836
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5335975064599103
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971136831978591,
+          "fixed_band": 9.80776830137482,
+          "n": 987,
+          "xy_scale": 7.341622826291226
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.492136207819819
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6064369495753636
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.58659186353211
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6992950596812464
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.675335203075345
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9580317079070109
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.5140304163155
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2802595764735645
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.942272584390007,
+          "fixed_band": 10.593630742597018,
+          "n": 976,
+          "xy_scale": 6.947615471473076
+        }
+      }
+    },
+    "Stratified_4000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.565986519135388
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6173156030601967
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.1282019595126
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7313270595325085
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.326084285945202
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9222894613771937
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.229249475045453
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3906525781851435
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.143585055620045,
+          "fixed_band": 10.28367420121448,
+          "n": 984,
+          "xy_scale": 7.0331578858905575
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.736687697887383
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6256391892585909
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.39532152161899
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.874239575721179
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.209182196556009
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.940956531486027
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.06335224910533
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5339761727218453
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.97169704073587,
+          "fixed_band": 9.79973077493139,
+          "n": 987,
+          "xy_scale": 7.342355519400764
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.490476973471914
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6052155387778808
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.595613995876343
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.7012464922809123
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.676970279763959
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9572751524557135
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.524280139900068
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.281138293103582
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.942840511997605,
+          "fixed_band": 10.596869864946092,
+          "n": 976,
+          "xy_scale": 6.948719225265068
+        }
+      }
+    },
+    "Stratified_500_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.588530584704355
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6225395003176697
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.142822748689674
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.732297748098581
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.306897904668457
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9222656200345998
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.168326729337036
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3985954631780326
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.143053940542711,
+          "fixed_band": 10.259335410119961,
+          "n": 984,
+          "xy_scale": 7.030560702896523
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.713201516723927
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.630946615766523
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.352039676802317
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8661732771610753
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.192776362986104
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.941217887583706
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.041561912003576
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.532627916094507
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.9706781245462475,
+          "fixed_band": 9.829110868153837,
+          "n": 987,
+          "xy_scale": 7.338392450732073
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.487980900904756
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.607050440792012
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.569878655865049
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.698393468900276
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.672498823272885
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9606394085478724
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.509803982464124
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.277865880474275
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94099108158737,
+          "fixed_band": 10.601716408551304,
+          "n": 976,
+          "xy_scale": 6.94361036766067
+        }
+      }
+    },
+    "Stratified_500_250": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.582690700513584
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6245987071733727
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.077895398854732
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7370853529966177
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.297753429474781
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9214374134257424
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.205236713534223
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.383991234772462
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.140466228749257,
+          "fixed_band": 10.266405302206753,
+          "n": 984,
+          "xy_scale": 7.026984143095593
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.711267476991443
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6281553799606743
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.33781731522032
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.865103099893551
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.150273314298502
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9424168136950821
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.00264910811415
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5308174672562904
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.968806303607162,
+          "fixed_band": 9.830076833655468,
+          "n": 987,
+          "xy_scale": 7.336935805579843
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.474016708340084
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6010980925999918
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.538403752825719
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.694925953800154
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.625853865287858
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9577669187357214
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.4611752807403
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2725894607784505
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.93473242714832,
+          "fixed_band": 10.539238432002644,
+          "n": 976,
+          "xy_scale": 6.934203031317496
+        }
+      }
+    },
+    "Targeted_1000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.561300368791368
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6218344242911555
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.142949309214153
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7334069166578745
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.338501503525364
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9233554367480494
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.265077071011948
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.390510306210817
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.1446342768910585,
+          "fixed_band": 10.31720577498466,
+          "n": 984,
+          "xy_scale": 7.036421104774946
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.780336916127649
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627193777692362
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.475543841577398
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8767843664138297
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.198391343925435
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9438568868559483
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.07877679335166
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.530514912599511
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.975255008575911,
+          "fixed_band": 9.793504757174102,
+          "n": 987,
+          "xy_scale": 7.349229334503926
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.512697956763448
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6083536179121152
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.601894521122107
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6993542896942446
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.698091722879086
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9566961752618612
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.534828839252704
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.280010016012379
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.94709437835059,
+          "fixed_band": 10.640216584125367,
+          "n": 976,
+          "xy_scale": 6.949241003977617
+        }
+      }
+    },
+    "Targeted_1000_500": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.580073887004646
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.620168226563781
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.148659427963686
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7323878571840154
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.312997679276254
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9155779301931115
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.207559493619662
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3896834340046724
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.143367413166464,
+          "fixed_band": 10.278102258532531,
+          "n": 984,
+          "xy_scale": 7.037631779633568
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.77005616694308
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6295031179420212
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.44117818086448
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8724331710637556
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.219444178286189
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9438376440395446
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.04618155568108
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5363090144747567
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.971639535811271,
+          "fixed_band": 9.755198335900278,
+          "n": 987,
+          "xy_scale": 7.343371402153075
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.492628431488798
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6041231728855652
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.564473873438065
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6957810538201183
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.684859840898739
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9543458590400575
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.50632308585413
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2749359679818166
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.942574601064984,
+          "fixed_band": 10.59519836538148,
+          "n": 976,
+          "xy_scale": 6.945302317769367
+        }
+      }
+    },
+    "Targeted_2000_1000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.564697161190493
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6230660136541444
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.12616750393423
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7356348104087034
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.357343373793622
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9199050816942616
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.225219611384688
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.3857393907418465
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145387668319595,
+          "fixed_band": 10.348106165159802,
+          "n": 984,
+          "xy_scale": 7.038100695096872
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.78833329599334
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627776243757662
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.47126880672832
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8730540445592916
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.21030229939911
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9429499138756736
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.066341520019797
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.532635145003353
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.972787746713377,
+          "fixed_band": 9.75565257776275,
+          "n": 987,
+          "xy_scale": 7.346611037646927
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.512135456291816
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6092324749872966
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.622307318020113
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6944326217492653
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.679516411519696
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.953838829387088
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.530044544553736
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2796170684480774
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.945416343230378,
+          "fixed_band": 10.602167916156624,
+          "n": 976,
+          "xy_scale": 6.95142324985125
+        }
+      }
+    },
+    "Targeted_2000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.560582998586227
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6232536767950458
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.124871393022833
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7356040822165584
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.35648549195613
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.922576114525706
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.2417212218376
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.386671089112429
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.145080789358411,
+          "fixed_band": 10.338914143449703,
+          "n": 984,
+          "xy_scale": 7.036459935528605
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.789094906931751
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627479962850812
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.473214997346812
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.875389931775482
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.204440767690063
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9431696209765887
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.085656659010407
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.5309361840425963
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.974572965960847,
+          "fixed_band": 9.790637018975488,
+          "n": 987,
+          "xy_scale": 7.348823606691374
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.503754144072037
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6088816164287838
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.624147805845721
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.696372704819085
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.693426400458328
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9557053282843657
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.534752264535108
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2811938288178712
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.9467702392698145,
+          "fixed_band": 10.604964399199815,
+          "n": 976,
+          "xy_scale": 6.951827885072469
+        }
+      }
+    },
+    "Targeted_4000_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.565872162762572
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6214877138072776
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.121834360141843
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7330111501664813
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.349607260207591
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9226022323188827
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.266735940771095
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.387205204449494
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.143589661733135,
+          "fixed_band": 10.31243529451629,
+          "n": 984,
+          "xy_scale": 7.034341596737498
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.785801948780566
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.627263367604716
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.45532824884666
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.87314343644287
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.211314322793
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9417470547219897
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.084345926174215
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.531159278381266
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.973972406579416,
+          "fixed_band": 9.787769051647292,
+          "n": 987,
+          "xy_scale": 7.347216050450739
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.506673419976462
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6098383836233967
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.633115359983323
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.699781128308289
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.691838055899492
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9555619157330624
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.538931968850243
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.281746007494827
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.945817083910035,
+          "fixed_band": 10.606577154390505,
+          "n": 976,
+          "xy_scale": 6.951569779373968
+        }
+      }
+    },
+    "Targeted_500_2000": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 11.549864351491017
+            },
+            "EdgeCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.6217136847222302
+            },
+            "EuclideanCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 16.144911984995076
+            },
+            "MahalanobisCP": {
+              "k": 1756,
+              "n": 1950,
+              "unbounded": false,
+              "value": 2.7353330767552495
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 14.343959720061365
+            },
+            "EdgeCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 1.9232872056546753
+            },
+            "EuclideanCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 19.237479470431236
+            },
+            "MahalanobisCP": {
+              "k": 1854,
+              "n": 1950,
+              "unbounded": false,
+              "value": 3.391632456528571
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.143804375559034,
+          "fixed_band": 10.324705436829003,
+          "n": 984,
+          "xy_scale": 7.0343618958219665
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.779182217730805
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6260900751669631
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.475266818026352
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.877390818982772
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.20973711627874
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9410712577339528
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.08155693868007
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.52958160897496
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.97564943416382,
+          "fixed_band": 9.802058863968977,
+          "n": 987,
+          "xy_scale": 7.349130335480497
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.517929120422792
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6095218344154707
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.608323127358284
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.6984889049983094
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.691730570657604
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.9544564927541526
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.53444216849005
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.280408785858904
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.948005207889299,
+          "fixed_band": 10.649468719924464,
+          "n": 976,
+          "xy_scale": 6.950126415508668
+        }
+      }
+    },
+    "Targeted_500_250": {
+      "732601": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 11.569156935658196
+            },
+            "EdgeCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.6179497106226488
+            },
+            "EuclideanCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 16.16330500875162
+            },
+            "MahalanobisCP": {
+              "k": 1757,
+              "n": 1951,
+              "unbounded": false,
+              "value": 2.7385920516245466
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 14.298684408029366
+            },
+            "EdgeCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 1.9129329978639436
+            },
+            "EuclideanCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 19.20492208695707
+            },
+            "MahalanobisCP": {
+              "k": 1855,
+              "n": 1951,
+              "unbounded": false,
+              "value": 3.390619805425471
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 7.13952433753139,
+          "fixed_band": 10.287461274613637,
+          "n": 984,
+          "xy_scale": 7.031522824584532
+        }
+      },
+      "732602": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 11.720956038823005
+            },
+            "EdgeCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.6312232570074454
+            },
+            "EuclideanCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 16.445217144328122
+            },
+            "MahalanobisCP": {
+              "k": 1773,
+              "n": 1968,
+              "unbounded": false,
+              "value": 2.8719505676371258
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 14.20896295674827
+            },
+            "EdgeCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 1.9493323512281244
+            },
+            "EuclideanCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 20.05316046534982
+            },
+            "MahalanobisCP": {
+              "k": 1871,
+              "n": 1968,
+              "unbounded": false,
+              "value": 3.532207767696067
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.968379652145019,
+          "fixed_band": 9.73550318619921,
+          "n": 987,
+          "xy_scale": 7.3361394715841834
+        }
+      },
+      "732603": {
+        "cal": {
+          "90": {
+            "AbsoluteCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 11.515223493998064
+            },
+            "EdgeCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.6010619083459758
+            },
+            "EuclideanCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 15.55816140585305
+            },
+            "MahalanobisCP": {
+              "k": 1768,
+              "n": 1963,
+              "unbounded": false,
+              "value": 2.698879476274104
+            }
+          },
+          "95": {
+            "AbsoluteCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 13.65511848879362
+            },
+            "EdgeCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 1.956749943117262
+            },
+            "EuclideanCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 18.481192085004484
+            },
+            "MahalanobisCP": {
+              "k": 1866,
+              "n": 1963,
+              "unbounded": false,
+              "value": 3.2730401551045163
+            }
+          }
+        },
+        "dev": {
+          "d_scale": 6.940243310160247,
+          "fixed_band": 10.551570905741789,
+          "n": 976,
+          "xy_scale": 6.9426527083600025
+        }
+      }
+    }
+  },
+  "weights": "7aa814726ee2a807a2dd3d10b1046aacfe5849e8da1fd1554c2de697982f2e0b"
+}

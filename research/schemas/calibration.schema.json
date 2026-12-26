@@ -1,0 +1,164 @@
+{
+  "$id": "urn:tennis:p1:v1:calibration",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "additionalProperties": false,
+    "properties": {
+      "C_m": {
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 3,
+        "minItems": 3,
+        "type": "array"
+      },
+      "K": {
+        "items": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "maxItems": 3,
+        "minItems": 3,
+        "type": "array"
+      },
+      "R_cw": {
+        "items": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "maxItems": 3,
+        "minItems": 3,
+        "type": "array"
+      },
+      "camera_id": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "clock_prior_mean_s": {
+        "type": "number"
+      },
+      "clock_prior_sd_s": {
+        "minimum": 0,
+        "type": "number"
+      },
+      "covariance": {
+        "items": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 15,
+          "minItems": 15,
+          "type": "array"
+        },
+        "maxItems": 15,
+        "minItems": 15,
+        "type": "array"
+      },
+      "covariance_order": {
+        "const": [
+          "rot_x_rad",
+          "rot_y_rad",
+          "rot_z_rad",
+          "Cx_m",
+          "Cy_m",
+          "Cz_m",
+          "fx_px",
+          "fy_px",
+          "cx_px",
+          "cy_px",
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ]
+      },
+      "crop_origin_px": {
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      },
+      "distortion": {
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 5,
+        "minItems": 5,
+        "type": "array"
+      },
+      "distortion_order": {
+        "const": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ]
+      },
+      "resize_xy": {
+        "items": {
+          "exclusiveMinimum": 0,
+          "type": "number"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      },
+      "rotation_perturbation": {
+        "const": "left_camera"
+      },
+      "size_px": {
+        "items": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      },
+      "source": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "valid_s": {
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+      }
+    },
+    "required": [
+      "camera_id",
+      "K",
+      "distortion",
+      "distortion_order",
+      "R_cw",
+      "C_m",
+      "size_px",
+      "covariance",
+      "covariance_order",
+      "rotation_perturbation",
+      "valid_s",
+      "source",
+      "crop_origin_px",
+      "resize_xy",
+      "clock_prior_mean_s",
+      "clock_prior_sd_s"
+    ],
+    "type": "object"
+  },
+  "type": "array"
+}

@@ -1,0 +1,118 @@
+version: tennis-234-v1
+authorization: phase0_page28_as_confirmed_by_user
+mode: one_impact_given_candidate_local_baseline
+project: tennis-line-lab
+parent_design: protocols/p0/protocol.draft.yaml
+parent_matrix: protocols/p0/matrix.csv
+seeds: [732601,732602,732603]
+unit: independent_session_with_one_target_rally
+bootstrap: 5000
+clock:
+  reference: A
+  warmup: 24
+  measurement_sd_ms: 2.449489742783178
+  prior_sd_ms: 0.50
+  label_origin: after_ancillary_sync
+  search_frame_offsets: [-1,0,1]
+  shift_injections: after_ancillary_sync
+windows:
+  all_ms: [-100,100]
+  known_past_last_ms: -30
+  candidate_touch_ms: [-20,20]
+  seed_safe_pre_ms: -28
+  seed_safe_post_ms: 32
+model:
+  reference: controls.synthetic_reference
+  phase: independent_per_nonreference
+  fov: [1920,1080]
+  feature_proxy_sd: [0.08,0.20,0.06]
+  line_fraction: 0
+  reliability: ridge_regression_along_and_cross_blur
+  e: 0.75
+  mu: 0.35
+  common_decoder: nominal_sweep_from_incoming_only
+  second_decoder: method_specific_outgoing_if_available
+  calibration_prior_sd: [0.00035,0.002,1.2,0.25]
+  jitter_prior_ms: 0.05
+  rebound_prior_sd_mps: [0.60,0.60,0.35]
+  target_source_sd: [0.0002,0.02,0.02,0.04,0.0005]
+  nominal_threshold_for_tangency_m: 1.0e-12
+gate:
+  per_seed: 256
+  roots: [732601,732602,732603]
+  support: [2,3,4]
+  raw_linear_baseline: diagnostic_on_curved_panel_and_exact_aligned_fixture
+  corrected_triangulation: required_random_phase
+  strict_xy_mm: 0.1
+  steps: [1.0e-4,1.0e-5,1.0e-6,1.0e-7]
+  fd_atol: 1.0e-7
+  fd_rtol: 1.0e-5
+  fd_neighbor_steps: 2
+  trials_disjoint: true
+pilot:
+  fit: 4000
+  dev: 1000
+  cases_per_root_speed: 128
+  ridge_candidates: [0.00001,0.0005,0.005]
+  reliability_choice: minimum_heldout_deviance
+  loss_huber: [1.5,2.5,4.0]
+  caps: [8,14,22]
+  failure_profiles: [[16,1.0e9],[32,1.0e11]]
+  score: paired_valid_edge_p95_mm_plus_250_times_failure_fraction_plus_2_times_median_iterations_over_10
+  selection_tie: lower_cap_lower_huber_stricter_failure
+  synthetic_primary_outlier_fraction: 0.0
+  outlier_pixels_sd: 9
+  timing_budget_phase_s: 7200
+  conservative_equivalent_full_fits_per_root_unit: [75,80,65]
+  core_per_seed_options: [4000,3000,2000,1500]
+  small_effect_precision: report_detectable_difference_from_dev_bootstrap
+  min_cal_per_seed: 2000
+  mc_per_seed: [[24,500],[16,300],[12,200],[10,150]]
+  fixed_budget_per_seed_options: [[512,512,1000],[384,384,800],[256,256,600],[192,192,500]]
+  calibration_must_follow_freeze: true
+  rerun_if_wall_limit_is_exceeded: false
+p2:
+  primary: P95_error_swept_Ours_minus_B3matched_paired_valid
+  secondary: B3fixed_after_same_warmup
+  compare: [B1raw,B1,B2,B2clock,B3fixed,B3matched,Ours]
+  add_uncorrected_clock: B3nominal
+  hypothesis: two_sided_allow_null_and_harm
+  causal: strict_past_only_cut_by_public_timestamps
+  exact: true_midpoint_supplied_clock_frozen
+  anomaly_per_seed: 64
+  ablation_order: [coupled,clock,anisotropic]
+  nuisance_priors: shared_camera_and_clock_with_no_target_updates_across_rallies
+p3:
+  alpha: [0.10,0.05]
+  dev: 1000
+  top: 15
+  failure_ranks: [invalid,edge,confident_wrong]
+  risk_targets: [0.50,0.75,0.90,0.95]
+  deployment: [binary,fixed_band_dev_75,raw_sigma_1.96,edge_cp95]
+  tie: block
+  mc_sources: [detector,calibration,clock,contact,all]
+  fixed_cal_curve: true
+  whole_pipeline_resamples: 5000
+  fixed_scenarios_only_for_development: true
+  directional_network_gate: independent_repetition_all_three_seeds_99pct_interval_excludes_zero_after_control_plus_practical_floor
+  directional_floor_mm: 1.0
+p4:
+  fit: 4000
+  mine: 2000
+  dev: 1000
+  cal: 2000
+  attempts: 2000
+  base_fractions: [0.125,0.25,0.5,1.0]
+  extra_attempts_by_base: [250,500,1000,2000]
+  extra_attempts_fixed_curve: 2000
+  exploration: 0.25
+  failure_fraction: 0.75
+  laplace_count_each_outcome: 1
+  sparse_min_n: 12
+  arm: [Base,Random,Stratified,Targeted,NoUpdate]
+  challenge_probability: [0.20,0.35,0.40,0.30,0.25,0.25]
+  challenge_stress: [0.65,0.75,0.85,0.75,0.70,0.75]
+  label_efficiency: per_accepted_independent_trajectory
+  dev_data_for_training: false
+  targets: [0.5,0.75,0.90,0.95]
+  network_if_controlled_residual: extra_arm_only

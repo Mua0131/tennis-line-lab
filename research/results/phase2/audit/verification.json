@@ -1,0 +1,14 @@
+{
+  "checked_predictions": 1431,
+  "checked_rows": 1018368,
+  "contacts": 576,
+  "empty_cells": 0,
+  "files": 6564,
+  "independent_panels": 63,
+  "max_contact_difference_mm": 2.7755575615628914e-14,
+  "ok": true,
+  "primary_direct_interval": [
+    -0.8716569764873234,
+    -0.4872056212357929
+  ]
+}

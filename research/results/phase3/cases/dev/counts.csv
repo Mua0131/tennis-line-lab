@@ -1,0 +1,15 @@
+﻿domain,n,invalid,valid,confident_wrong,automatic
+ID,3000,0,3000,2,2170
+S1_narrow,288,0,288,0,191
+S1_three,288,0,288,0,222
+S1_four,288,0,288,1,212
+S2_long,288,0,288,0,210
+S2_offset,288,0,288,0,209
+S2_jitter,288,0,288,2,211
+S2_jump,288,0,288,61,249
+S2_joint,288,0,288,58,258
+S3_fast,288,0,288,0,207
+S3_shallow,288,0,288,1,177
+S3_joint,288,0,288,0,159
+S4_material,288,0,288,40,255
+S4_multiple,288,57,231,0,151

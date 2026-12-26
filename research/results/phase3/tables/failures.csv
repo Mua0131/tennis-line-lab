@@ -1,0 +1,15 @@
+﻿domain,ok,insufficient_incoming,outgoing_or_turn,no_bracket,invalid_support_or_state,ill_conditioned,excess_rms,invalid_branch,unfinished
+ID,12000,0,0,0,0,0,0,0,0
+S1_narrow,2999,1,0,0,0,0,0,0,0
+S1_three,3000,0,0,0,0,0,0,0,0
+S1_four,3000,0,0,0,0,0,0,0,0
+S2_long,3000,0,0,0,0,0,0,0,0
+S2_offset,3000,0,0,0,0,0,0,0,0
+S2_jitter,3000,0,0,0,0,0,0,0,0
+S2_jump,3000,0,0,0,0,0,0,0,0
+S2_joint,3000,0,0,0,0,0,0,0,0
+S3_fast,3000,0,0,0,0,0,0,0,0
+S3_shallow,3000,0,0,0,0,0,0,0,0
+S3_joint,3000,0,0,0,0,0,0,0,0
+S4_material,3000,0,0,0,0,0,0,0,0
+S4_multiple,2478,422,0,0,9,0,74,0,17

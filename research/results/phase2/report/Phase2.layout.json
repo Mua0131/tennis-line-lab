@@ -1,0 +1,111 @@
+{
+  "report": [
+    {
+      "id": "s1",
+      "title": "双机位能把落点估到多准？",
+      "fs": 15.4,
+      "free": 92,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s2",
+      "title": "一次触地，两个位置量",
+      "fs": 15.4,
+      "free": 121,
+      "overflow": [],
+      "tables": 0
+    },
+    {
+      "id": "s3",
+      "title": "先检验数值精度，再比较方法",
+      "fs": 15.4,
+      "free": 90,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s4",
+      "title": "让各方法使用相同的观测",
+      "fs": 15.4,
+      "free": 89,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s5",
+      "title": "最难判的是离线不到 5 毫米的球",
+      "fs": 15.4,
+      "free": 168,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s6",
+      "title": "球印解码和观测时间怎样影响结果？",
+      "fs": 15.4,
+      "free": 89,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s7",
+      "title": "增加视角能否补偿机位过近？",
+      "fs": 15.4,
+      "free": 186,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s8",
+      "title": "把三项改动逐一拆开",
+      "fs": 15.4,
+      "free": 91,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s9",
+      "title": "阻力、反弹和曝光各起了多大作用？",
+      "fs": 15.4,
+      "free": 82,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s10",
+      "title": "触地时哪几帧最需要保住？",
+      "fs": 15.4,
+      "free": 179,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s11",
+      "title": "把误差来源换算成毫米",
+      "fs": 15.4,
+      "free": 101,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s12",
+      "title": "有些候选窗会给出错误的确定答案",
+      "fs": 15.4,
+      "free": 132,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s13",
+      "title": "算法用时与可复查材料",
+      "fs": 15.4,
+      "free": 87,
+      "overflow": [],
+      "tables": 1
+    }
+  ],
+  "valid_images": true,
+  "images": 6,
+  "links": 3
+}

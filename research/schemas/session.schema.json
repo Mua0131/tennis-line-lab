@@ -1,0 +1,74 @@
+{
+  "$id": "urn:tennis:p1:v1:session",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "axes": {
+      "const": "W:baseline_outer_midpoint,+x_out,+z_up,right; camera:right,down,forward; pixel_center:0,0"
+    },
+    "baseline_normal_xy": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    },
+    "baseline_outer_m": {
+      "type": "number"
+    },
+    "court_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reference_clock": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "rig_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "tennis.phase1.v1"
+    },
+    "session_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "real",
+        "analytic",
+        "ue"
+      ]
+    },
+    "time_origin": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "units": {
+      "const": {
+        "angle": "rad",
+        "pixels": "px",
+        "position": "m",
+        "time": "s",
+        "velocity": "m/s"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "session_id",
+    "rig_id",
+    "court_id",
+    "axes",
+    "units",
+    "source",
+    "time_origin",
+    "reference_clock",
+    "baseline_normal_xy",
+    "baseline_outer_m"
+  ],
+  "type": "object"
+}

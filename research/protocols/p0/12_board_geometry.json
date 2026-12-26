@@ -1,0 +1,14 @@
+{
+  "media_box_mm": [
+    297.0000127777778,
+    210.00000333333335
+  ],
+  "inside_corners": [
+    9,
+    6
+  ],
+  "edge_mm": 24.999999388888888,
+  "aim_distance_m": 9.792343948207701,
+  "frontoparallel_pitch_px": 3.0636178044131697,
+  "scope": "Nominal PDF vector length and single-camera pinhole estimate at aim point. No print or field measurement."
+}

@@ -30,3 +30,11 @@
 cd reproduce
 pwsh -NoProfile -File .\run.ps1 -Action all -RunId review01
 ~~~
+
+## 后续实验
+
+如果只看中期实验，可以先读上面的两页说明。后续实验又追问了两件事。球碰地时恰好没有拍到，能不能用前后几帧把位置算出来？离线只有几毫米时，哪些球应该交给人复看？
+
+[12 页研究总述](research/results/overview/EXPERIMENTS_REPORT.pdf) · [带书签的完整报告](research/EXPERIMENTS_REPORT.pdf) · [代码、数据与复现方法](research/) · [实拍准备](research/docs/real_capture_checklist.md)
+
+后续结果仍来自受控仿真。换一批 12,000 个模拟会话，用估计区间筛选后有 8,823 个球被自动判罚，其中 27 个判错。越靠近底线，判断越难。实际拍摄还要验证时钟是否跳帧、标定板是否看得清，以及真实球印和模型相差多少。

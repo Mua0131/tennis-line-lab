@@ -1,0 +1,14 @@
+{
+  "clock_sd_ms": 0.23593538166335365,
+  "fixed_fullrank": 576,
+  "fullrank_with_pose": 0,
+  "pulse_60s_ppm": {
+    "absolute_max": 43.793473200195365,
+    "absolute_mean": 9.409351988437699,
+    "absolute_median": 8.011359393426506,
+    "absolute_p95": 23.029091800105114,
+    "absolute_rmse": 11.723671692622382
+  },
+  "rank_sessions": 576,
+  "rank_with_pose": 27.0
+}

@@ -1,0 +1,32 @@
+% Independent simulation study. Use booktabs.
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Case counts. No diagnostic is used for training.}
+\label{tab:phase3-sealed-1}
+\def\ResearchTable{\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Domain & Total & Invalid & Auto & Auto wrong \\
+\midrule
+{ID} & {12000} & {0} & {8823} & {27} \\
+{S1\_narrow} & {3000} & {1} & {2114} & {5} \\
+{S1\_three} & {3000} & {0} & {2271} & {4} \\
+{S1\_four} & {3000} & {0} & {2341} & {7} \\
+{S2\_long} & {3000} & {0} & {2196} & {13} \\
+{S2\_offset} & {3000} & {0} & {2228} & {23} \\
+{S2\_jitter} & {3000} & {0} & {2234} & {23} \\
+{S2\_jump} & {3000} & {0} & {2757} & {664} \\
+{S2\_joint} & {3000} & {0} & {2712} & {624} \\
+{S3\_fast} & {3000} & {0} & {2158} & {6} \\
+{S3\_shallow} & {3000} & {0} & {1951} & {13} \\
+{S3\_joint} & {3000} & {0} & {1902} & {9} \\
+{S4\_material} & {3000} & {0} & {2637} & {368} \\
+{S4\_multiple} & {3000} & {522} & {1696} & {10} \\
+\bottomrule
+\end{tabular}}
+\sbox0{\ResearchTable}
+\ifdim\wd0>\linewidth\footnotesize\setlength{\tabcolsep}{3pt}\sbox0{\ResearchTable}\fi
+\ifdim\wd0>\linewidth\scriptsize\setlength{\tabcolsep}{2pt}\sbox0{\ResearchTable}\fi
+\ifdim\wd0>\linewidth\tiny\setlength{\tabcolsep}{1.8pt}\sbox0{\ResearchTable}\fi
+\usebox0
+\end{table}

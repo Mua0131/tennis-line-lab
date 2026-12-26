@@ -1,0 +1,15 @@
+{
+  "analysis": "b992a347abe9a7ca8880a6ecc99b727003d2d3b4155f9b1b2e44b1b41781c207",
+  "directional": 3000,
+  "fit": 30000,
+  "mining": 6000,
+  "no_update_rows": 273000,
+  "numerical_code": "d1991ecadedcff140ec331e563ae86f21f478b730d7749a36e4e70ea65f09964",
+  "order_error": 0.0,
+  "scored_rows": 1248000,
+  "script": "5e77e92b5cb105e73be78e1e3a9a21b1db90d76557dc7dbd532dd0a16f2b6ebe",
+  "sealed_and_cal_dev_fits": 480,
+  "session_ids": 78000,
+  "test": 30000,
+  "verified": true
+}

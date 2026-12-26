@@ -1,0 +1,16 @@
+{
+  "additional_only": true,
+  "agrees_with": "B3fixed",
+  "files": {
+    "nominal_clock.csv": "34e5f486f83ac5c2e9eb1f500cda527beb22f87357186ffbc85b48762eab3a0c",
+    "pytest.log": "ac5abb6f1e9e9c26b67581a3e7df8b35d7f94993b001445d2487a1e458d5e9c1",
+    "pytest.xml": "ef270e9f1415b77fd1d4e31f73b6b8f59c4a94cbed90d4d5a2cd9b4a5f20b5bb",
+    "results.json": "80ab23c70d4733d9444b90c70f2a3b0b2a286c807e962cc456376d3176f01a29"
+  },
+  "max_mm": 1.134575651513495e-08,
+  "method": "B3nominal",
+  "numerical_reads": 2304,
+  "source": "d3ded278da4de93bf33eea8d86a90af6c1f41784c934e3c197dad598ef76a587",
+  "validator_tests": 21,
+  "verified_at": "2026-12-26T07:33:59.904+00:00"
+}

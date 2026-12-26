@@ -1,0 +1,103 @@
+{
+  "report": [
+    {
+      "id": "s1",
+      "title": "多生成难球，有没有带来精度收益？",
+      "fs": 15.4,
+      "free": 162,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s2",
+      "title": "只用开发阶段的失败决定采样比例",
+      "fs": 15.4,
+      "free": 92,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s3",
+      "title": "哪些参数允许从新增样本学习？",
+      "fs": 15.4,
+      "free": 87,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s4",
+      "title": "同一批球，五种训练方式",
+      "fs": 15.4,
+      "free": 91,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s5",
+      "title": "基础标注量从 500 增至 4,000",
+      "fs": 15.4,
+      "free": 265,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s6",
+      "title": "固定追加 2,000 条，标注成本怎样算？",
+      "fs": 15.4,
+      "free": 181,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s7",
+      "title": "不同种子是否给出一致的方向？",
+      "fs": 15.4,
+      "free": 158,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s8",
+      "title": "训练方式改变后，重新校准每个模型",
+      "fs": 15.4,
+      "free": 90,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s9",
+      "title": "把自动率强行提高会怎样？",
+      "fs": 15.4,
+      "free": 85,
+      "overflow": [],
+      "tables": 2
+    },
+    {
+      "id": "s10",
+      "title": "求解失败集中在哪些条件？",
+      "fs": 15.4,
+      "free": 163,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s11",
+      "title": "没有触发额外残差网络",
+      "fs": 15.4,
+      "free": 92,
+      "overflow": [],
+      "tables": 1
+    },
+    {
+      "id": "s12",
+      "title": "优先补齐哪一类实测证据？",
+      "fs": 15.4,
+      "free": 137,
+      "overflow": [],
+      "tables": 1
+    }
+  ],
+  "valid_images": true,
+  "images": 7,
+  "links": 0
+}

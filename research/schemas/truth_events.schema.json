@@ -1,0 +1,110 @@
+{
+  "$id": "urn:tennis:p1:v1:truth_events",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "baseline_x_m": {
+      "type": "number"
+    },
+    "contact_center_m": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "contact_s": {
+      "type": "number"
+    },
+    "decision": {
+      "enum": [
+        "IN",
+        "OUT"
+      ]
+    },
+    "edge_at_s": {
+      "type": "number"
+    },
+    "edge_m": {
+      "type": "number"
+    },
+    "parent_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "rally_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reference": {
+      "const": "synthetic_swept_only"
+    },
+    "release_center_m": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "release_s": {
+      "type": "number"
+    },
+    "session_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "v_in_mps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "v_out_mps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "w_in_radps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "w_out_radps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    }
+  },
+  "required": [
+    "session_id",
+    "rally_id",
+    "parent_id",
+    "contact_s",
+    "release_s",
+    "contact_center_m",
+    "release_center_m",
+    "v_in_mps",
+    "v_out_mps",
+    "w_in_radps",
+    "w_out_radps",
+    "baseline_x_m",
+    "edge_m",
+    "edge_at_s",
+    "decision",
+    "reference"
+  ],
+  "type": "object"
+}

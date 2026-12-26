@@ -1,0 +1,12 @@
+{
+  "accepted_sha": "e5a37e3a888263dc45e4ded1d4962e2f950ee74d1e11195393a6873bec3de426",
+  "completed_utc": "2026-12-26T05:14:36.750+00:00",
+  "numerical_results": {
+    "input": "2c7284ac0578ae002163092d88ba26449442aae470a071015619a4b0c83cf3b2",
+    "predictions": "115b8a79ef3d257ce5c7526a9fe5c6201bb2c19f7367e244cae5b85d17c437b3",
+    "private": "b90ae0f4719ada96c9fd2b1f5cb332e23c5fcafe32607035c6dcda6e54fa1bbd",
+    "scored": "b42e54e288455bd644dc97beda47ed77e979e2494e37c36c401d80d86766deb8",
+    "tables": "a183d4222329ca49a29412c7e01d07747020bc624a7ab7ea7378171af066850b"
+  },
+  "run_id": "p1_20261226_01"
+}

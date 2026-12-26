@@ -1,0 +1,22 @@
+{
+  "bounds": [
+    0.025,
+    0.975
+  ],
+  "key": [
+    732601,
+    1,
+    5,
+    12,
+    0,
+    0,
+    7,
+    913
+  ],
+  "method": "paired resample of pooled sessions",
+  "method_details": "same resampled parents for all conditions; valid pairs selected after resampling",
+  "n": 6000,
+  "quantile_method": "linear",
+  "repetitions": 5000,
+  "unit": "one fresh session / target"
+}

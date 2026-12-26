@@ -1,0 +1,107 @@
+{
+  "$id": "urn:tennis:p1:v1:references",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "ambiguity": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "annotator": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "edge_high_m": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "edge_low_m": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "rally_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reference_uri": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "scale_m_per_px": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "session_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "t_high_s": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "t_low_s": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "trajectory_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "session_id",
+    "rally_id",
+    "trajectory_id",
+    "source",
+    "annotator",
+    "reference_uri",
+    "scale_m_per_px",
+    "edge_low_m",
+    "edge_high_m",
+    "t_low_s",
+    "t_high_s",
+    "ambiguity"
+  ],
+  "type": "object"
+}

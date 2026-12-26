@@ -1,0 +1,88 @@
+{
+  "$id": "urn:tennis:p1:v1:trajectory",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "L_rowmajor_m": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "number"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "branch": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "omega_radps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "p_m": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "patch_center_m": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "number"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "quat_xyzw": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "type": "array"
+    },
+    "time_s": {
+      "type": "number"
+    },
+    "trajectory_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "v_mps": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    }
+  },
+  "required": [
+    "trajectory_id",
+    "time_s",
+    "p_m",
+    "v_mps",
+    "omega_radps",
+    "quat_xyzw",
+    "branch",
+    "patch_center_m",
+    "L_rowmajor_m"
+  ],
+  "type": "object"
+}

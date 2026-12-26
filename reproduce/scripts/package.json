@@ -1,0 +1,6 @@
+{
+  "name": "tennis-p1-local-print",
+  "private": true,
+  "description": "Optional offline HTML to PDF export with a locally installed Chrome",
+  "dependencies": {"playwright": "1.62.1"}
+}

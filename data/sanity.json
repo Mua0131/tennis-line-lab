@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "contact_max_vs_dense_mm": 4.486161442329717e-09,
+  "contact_scan_intervals": 131072,
+  "derivative_blocks": 36,
+  "derivative_checks": 144,
+  "derivative_worst_best_ratio": 0.010641350078804832,
+  "drag_max_vs_dop853_mm": 1.3158262554310133e-08,
+  "duration_s": 42.52894039999228,
+  "independent_parents": 768,
+  "launch_time_max_ms": 2.634406364929176e-10,
+  "launch_xy_max_mm": 1.8179138081033026e-08,
+  "matched_cells": 36,
+  "matched_reads": 9216,
+  "matched_valid": 9216,
+  "per_field_max": {
+    "max_edge_mm": 1.9267920592369592e-10,
+    "max_legacy_difference_mm": 0.0,
+    "max_time_ms": 5.2388648974499574e-12,
+    "max_v_mps": 2.1516156589437942e-13,
+    "max_xy_mm": 1.9454035012047256e-10
+  },
+  "point_projection_max_px": 0.0,
+  "role": "gate",
+  "sensor_frames": 38400,
+  "sensor_valid": 36587,
+  "shutter_max_vs_dense_px": 6.123900675447658e-08,
+  "sync_xy_max_mm": 5.429524106964552e-11
+}
